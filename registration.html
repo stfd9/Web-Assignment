@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8" />
+    <!--CSS-->
+    <link href="basic.css" rel="stylesheet" />
+    <link href="registration.css" rel="stylesheet" />
+    <meta name="keywords" content="ktmb, train, keretapi, transports">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KTMG Keretapi Tanah Melayu Go!</title>
+</head>
+
+<body>
+    <nav>
+        <div class="nav_bar">
+            <img src="image/menu.png" alt="sidebaer" class="sidebarOpen" />
+            <a href="main.html"><img src="image/icon.png" alt="" class="logo" /></a>
+            <div class="menu">
+                <div class="side_menu">
+                    <span class="logo"><a href="main.html">KTMG</a></span>
+                    <i class="bx bx-x siderbarClose"></i>
+                </div>
+                <ul class="nav_link">
+                    <li><a href="main.html">Home</a></li>
+                    <li><a href="ticket.html">Ticketing</a></li>
+                    <li><a href="map.html">Route & Timetable</a></li>
+                    <li><a href="login.html">Login</a></li>
+                </ul>
+            </div>
+
+            <div class="darkLight">
+                <div class="dark_light">
+                </div>
+                <div class="profile_icon">
+                    <img src="image/user_w.png" alt="" class="user_w" onclick="window.location.href='profile.html'">
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="wrapper">
+        <div class="form-box register">
+            <h2>Registration</h2>
+            <form action="#" id="registerForm">
+                <div class="input-box">
+                    <input types="text" required id="username">
+                    <label>Name (Per NRIC)</label>
+                </div>
+                <div class="input-box">
+                    <input type="text" required id="nric">
+                    <label>NRIC (Without '-')</label>
+                </div>
+                <div class="input-box">
+                    <input types="email" required id="email">
+                    <label>Email</label>
+                </div>
+                <div class="input-box">
+                    <input type="password" required id="password">
+                    <label>Password</label>
+                </div>
+                <div class="forgot">
+                    <label><input type="checkbox" required> I agree to the terms & conditions</label>
+                </div>
+                <button type="submit" class="btn">Register</button>
+                <div class="register">
+                    <p>Already have an account?&nbsp;&nbsp;&nbsp; <a href="login.html" class="reg-link">Login</a></p>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+          <div class="row">
+            <div class="f-col">
+              <h4>About KTMG</h4>
+              <ul>
+                <li><a href="corporate.html">Corporate</a></li>
+                <li><a href="aboutus.html">About Us</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+                <li><a href="feedback.html">Feedback Form</a></li>
+              </ul>
+            </div>
+            <div class="f-col"> 
+              <h4>Timetable</h4>
+              <ul>
+                <li><a href="ktm.html">KTM Komuter</a></li>
+                <li><a href="ets.html">Electric Train Services(ETS)</a></li>
+                <li><a href="intercity.html">KTM Intercity</a></li>
+              </ul>
+            </div>
+            <div class="f-col">
+              <h4>Social Media</h4>
+              <div id="info">
+                <div class="address">
+                  <p>KTMG Corporate Headquarters,</p>
+                  <p>Jalan Genting Kelang,</p>
+                  <p>53000 Wilayah Persekeutuan,</p>
+                  <p>Kuala Lumpur</p>
+                </div>
+    
+                <div class="contact">
+                  <p>&nbsp;</p>
+                  <p>&#9743;Phone:<a href="tel:+6031234567"> +603-1234567</a></p>
+                  <p>&#9993; Email :<a href="mailto:service@ktmb.com.my"> service@ktmb.com.my</a></p>
+                  <p>Operation time: 8:00am - 12.00am</p>
+                </div>
+              </div>
+              <div class="soc">
+                <a href="https://www.facebook.com/ktmberhad/" target="_blank"><img src="image/facebook.png" alt="facebook"
+                    class="fb"></a>
+                <a href="https://www.instagram.com/ktmbofficial/?hl=en" target="_blank"><img src="image/instagram.png"
+                    alt="instagram" class="ig"></a>
+                <a href="https://www.youtube.com/KTMBRailChannel" target="_blank"><img src="image/youtube.png" alt="youtube"
+                    class="yt"></a>
+                <a href="https://twitter.com/ktm_berhad?lang=en" target="_blank"><img src="image/X.png" alt="twitter"
+                    class="twitter" width="35px" height="39px"></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </footer>
+    <div class="copyr">
+        <p>2018 All Rights Reserved KTM Berhad, KTM Berhad Shall Not Be Liable For Any Loss Or Damage Caused By The
+            Usage Of Any Information Obtained From This Site.</p>
+        <p>&copy; Copyright 2018 By KTM Berhad</p>
+    </div>
+</body>
+
+<script src="basic.js"></script>
+<script src="reg.js"></script>
+<script src="currentuser.js"></script>
+
+</html>

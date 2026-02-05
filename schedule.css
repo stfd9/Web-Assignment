@@ -1,0 +1,88 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* Adjust table and H2*/
+body h1{
+    margin-top: 100px;
+    padding-left: 35px;
+}
+
+table{
+    margin-top: 20px;
+    margin-bottom: 50px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Table Styles */
+table.selatan{
+    border: 5px outset rgb(151, 151, 151);
+    border-collapse: separate;
+    font-family: "Montserrat", sans-serif;
+    width: 95%;    
+ }
+
+ tr{
+    height: 25px;
+ }
+ 
+ th, td{
+    border: 1px solid gray;
+    vertical-align: top;
+    padding: 5px;
+    text-align: center;
+ }
+
+/* For table's caption */
+caption{
+    text-align: right;
+    caption-side: bottom;
+    font-weight: bolder;
+ }
+
+ /* For legend design */
+ .legend{
+    margin-top: -40px;
+    margin-left: 35px;
+ }
+
+ .legend td,
+ .legend th{  
+    height: 20px;
+    padding: 5px  ;
+    margin: 0;
+    border: 1px solid black;
+    font-size: 12px;
+ }
+
+ /* For note design */
+ .note {
+   margin-top: -40px;
+   margin-left: 90px;
+ }
+
+ .note td,
+ .note th{  
+    height: 20px;
+    padding: 5px;
+    margin: 0;
+    border: 1px solid black;
+ }
+
+ /* For ets page legend design */
+ .ets{
+   margin-left: 150px;
+   font-size: 0.8em;
+   border: 1px solid black;
+ }
+
+ /* For download table */
+.link{
+   font-size: 13px;
+   border: solid 2px black;
+}
+
+.link a{
+   text-decoration: none;
+   color: black;
+   font-weight: bolder;
+}

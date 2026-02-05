@@ -1,0 +1,286 @@
+
+.center{
+    width :100%;
+    height:100%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.container{
+    border: 3px solid black;
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+    background-color: white;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+h2{
+    margin-top: 20px;
+    text-align: center;
+}
+
+#route{
+    text-align: center;
+}
+
+h5{
+    text-align: center;
+    font-size: 20px;
+}
+
+.tickets{
+    width:850px;
+    height:fit-content;
+    border:0.6mm solid rgba(41, 24, 47, 0.08);
+    border-radius:3mm;
+    box-sizing:border-box;
+    padding:15px;
+    /* max-height: 96vh; */
+    background-color: rgb(255, 255, 255);
+    box-shadow: 0px 5px 50px -12px rgb(136, 198, 255);
+    margin-top: 20px;
+    margin-bottom: 50px;
+}
+
+.seatsSelection{
+    background:rgb(176, 206, 246);
+    display:flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-direction:column;
+    box-sizing:border-box;
+    padding:20px;
+}
+
+.seats {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    min-height: 160px;
+    position: relative;
+    align-items: center; /* Center the grid horizontally */
+    
+}
+
+.status{
+    width:100%;
+    display:flex;
+    align-items:center;
+    justify-content:space-evenly;
+}
+
+.seats::before{
+    content:"";
+    position:absolute;
+    bottom:0;
+    left:35%;
+    width: 220px;
+    height:7px;
+    background:grey;
+    border-radius:0 0 5mm 5mm;
+    border-top:0.5mm solid lightslategrey;
+}
+
+.condition{
+    font-size:24px;
+    position:relative;
+}
+
+.condition p{
+    margin-left: 30px;
+}
+
+.condition::before{
+    content:"";
+    position:absolute;
+    top:50%;
+    left:-12px;
+    transform:translate(0,-50%);
+    width: 30px;
+    height: 30px;
+    background:white;
+    outline:0.2mm solid rgb(60, 57, 239);
+    border: 2px solid black;
+    
+}
+
+.condition:nth-child(2)::before{
+    background:lightslategray;
+    outline: none;
+    width: 30px;
+    height: 30px;
+    border: 2px solid black;
+}
+
+.condition:nth-child(3)::before{
+    background:green;
+    outline: none;
+    width: 30px;
+    height: 30px;
+    border: 2px solid black;
+}
+
+.all-seats{
+    display:grid;
+    grid-template-columns:repeat(10,1fr);
+    grid-gap:15px;
+    margin:60px 0;
+    margin-top:20px;
+    position:relative;
+}
+
+.seat-layout {
+    display: grid;
+    grid-template-columns: repeat(18, 1fr); /* 10 seats + 4 empty + 4 empty */
+    justify-items: center; /* Center align seats horizontally */
+    align-items: center; /* Center align seats vertically */
+    max-width: 850px; /* Limit width to match the container */
+    width: 100%; /* Ensure full width */
+    margin: auto; /* Center the grid horizontally */
+    margin-left: 170px;
+    margin-top: 20px;
+    margin-bottom: -20px;
+}
+
+.seat {
+    width: 40px; /* Adjust size as needed */
+    height: 40px; /* Adjust size as needed */
+    margin: 5px; /* Adjust spacing as needed */
+    background-color: #ffffff; /* Default seat color */
+    border-radius: 5px; /* Rounded corners */
+    cursor: pointer; /* Show cursor on hover */;
+}
+
+
+.seat.selected {
+    background-color: #007bff; 
+}
+
+.seat:hover {
+    background-color: #9bf5d8;
+}
+
+.all-seats input:checked + label{
+    background: lightgreen;
+    outline:none;
+}
+
+.seat.booked{
+    background: lightslategray;
+    outline:none;
+}
+
+input{
+    display:none;
+}
+
+.times {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%; 
+    margin-bottom: 20px; /* Add margin bottom for spacing */
+    font-size:14px;
+    padding:6px 10px;
+    background: whitesmoke;
+    border-radius:2mm;
+    cursor:pointer;
+}
+
+.times{
+    width:100%;
+    display:flex;
+    flex-direction:row;
+    align-items:center;
+    justify-content:center;
+    margin-top:50px;
+}
+
+.times-thing{
+    width:50px;
+    height:50px;
+    background:lightblue;
+    text-align:center;
+    display:flex;
+    justify-content: center;
+    flex-direction: column;
+    border-radius: 24px;
+}
+
+.selectedDepartureDate input:checked + label{
+    background:lightgreen;
+    color:white;
+}
+
+.times{
+    margin-top: 10px;
+    width:100%;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    margin-top:10px;
+    font-weight: bolder;
+}
+
+.times input:checked + label{
+    background:lightgreen;
+    color:black;
+}
+
+.price{
+    width:100%;
+    box-sizing: border-box;
+    padding: 10px 20px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+
+.total{
+    display:flex;
+    flex-direction:column;
+    align-items:flex-start;
+    justify-content:center;
+    font-size:16px;
+    font-weight:600;
+}
+
+.total span{
+    font-weight:400;
+    font-size:11px;
+}
+
+.price button{
+    margin-top: 15px;
+    margin-right: 15px;
+    background:gainsboro;
+    font-family:poppins;
+    font-size:20px;
+    padding:7px 14px;
+    border-radius:2mm;
+    outline:none;
+    border:none;
+    cursor:pointer;
+}
+
+button:hover{
+    background: lightblue;
+}
+
+.seat.booked {
+    background-color: grey;
+}
+
+input[disabled] + label {
+    background-color: grey;
+    cursor: not-allowed;
+}
+
+.total {
+    font-size: 30px;
+}
+
+.total span{
+    font-size: 20px;
+}

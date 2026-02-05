@@ -1,0 +1,173 @@
+
+.content_wrapper{
+    width: 100%;
+    height: 100vh;
+    background-image: url(route_img/background.jpg);
+    background-position: center;
+    background-size: cover;
+}
+
+.intro {
+    width: 85%;
+    margin-left: auto;
+    margin-right: auto;
+    display: flex;
+    height: 100%;
+    align-items: center;
+}
+
+.col {
+    flex-basis: 50%;  
+}
+
+h1{
+    color:white;
+    font-size: 70px;
+}
+
+p{
+    color:white;
+    font-size: 15px;
+}
+
+.card {
+    width: 200px;
+    height: 230px;
+    display: inline-block;
+    border-radius: 10px;
+    padding: 15px 25px;
+    box-sizing: border-box;
+    cursor: pointer;
+    margin: 20px 40px;
+    
+    background-position: center;
+    background-size: cover;
+
+    overflow: hidden;
+    position: relative;
+    transition: transform 1s;
+}
+
+.fullMap{
+    background-image: url(route_img/fullRouteBgd.jpg);
+}
+
+.KTM_Route{
+    background-image: url(route_img/ktmBgd.jpg);
+}
+
+.Intercity_Route{
+    background-image: url(route_img/intercityBgd.jpg);
+}
+
+.ETS_Route{
+    background-image: url(route_img/etsBgd.jpeg);
+}
+
+.cardTitle {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: transparent;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    transition: all 0.3s ease;
+    box-sizing: border-box;
+    transform: translateY(100%);
+}
+.card:hover{
+    transform: scale(1.1);
+}
+
+.card:hover .cardTitle{
+    transform: translateY(0);
+    background-color: white;
+    color:black;
+}
+
+.card:not(:hover) {
+    transform: scale(1);
+}
+
+h5{
+    color:white;
+    text-shadow: 0 0 5px #999;
+}
+
+@media only screen and (max-width: 600px) {
+    .intro {
+        flex-direction: column; /* Stack columns vertically on smaller screens */
+    }
+
+    .col {
+        width: 100%; /* Each column takes full width */
+        text-align: center; /* Center align text */
+        margin: 10px auto; /* Center columns horizontally with margin */
+    }
+    
+    .col h1 {
+        font-size: 35px;
+    }
+
+    .col p {
+        font-size: 10px;
+    }
+    .card {
+        max-width: 30%;
+        max-height: 30%;
+        margin: 10px; /* Add margin between cards */
+    }
+}
+
+@media only screen and (min-width: 601px)and (max-width: 900px) {
+    .intro {
+        flex-direction: column; /* Stack columns vertically on smaller screens */
+    }
+
+    .col {
+        width: 100%; /* Each column takes full width */
+        text-align: center; /* Center align text */
+        margin: 10px auto; /* Center columns horizontally with margin */
+    }
+    
+    .col h1 {
+        font-size: 45px;
+    }
+
+    .col p {
+        font-size: 14px;
+    }
+    .card {
+        max-width: 30%;
+        max-height: 40%;
+        margin: 10px; /* Add margin between cards */
+    }
+}
+
+@media only screen and (min-width: 901px)and (max-width: 1246px) {
+    .intro {
+        flex-direction: column; /* Stack columns vertically on smaller screens */
+    }
+
+    .col {
+        width: 100%; /* Each column takes full width */
+        text-align: center; /* Center align text */
+        margin: 10px auto; /* Center columns horizontally with margin */
+    }
+    
+    .col h1 {
+        font-size: 50px;
+        margin-bottom: 10px;
+    }
+
+    .col p {
+        font-size: 18px;
+    }
+    .card {
+        max-width: 30%;
+        max-height: 50%;
+        margin: 10px; /* Add margin between cards */
+    }
+}

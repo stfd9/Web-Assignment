@@ -1,0 +1,284 @@
+@import url('https://fonts.googleapis.com/css2?family=Jersey+15&display=swap');
+
+.content_wrapper{
+    width: 100%;
+    height: 150vh;
+    background-image: url(aboutus_image/aboutus_background.jpg);
+    background-position: center;
+    background-size: cover;
+    text-align: center;
+    font-family: "Jersey 15", sans-serif;
+}
+
+
+
+section {
+    max-width: 800px;
+    margin: auto;
+    margin-left: 300px;
+}
+
+.msg{
+    margin-left: 120px;
+    color: white;
+}
+
+.msg h1{
+    font-size: 3em;
+}
+
+.msg p{
+    font-weight: bolder;
+}
+
+.grid-display dd{
+    line-height: 1.6;
+    color: #666;
+}
+
+.grid-display dt {
+    font-size: 30pt;
+    font-style: oblique;
+    color: #333;
+    font-weight: bolder;
+}
+
+.aboutustext dd{
+    text-align: center;
+    line-height: 1.6;
+
+}
+
+.aboutustext h2{
+    color: #333;
+}
+
+
+.grid-display{
+    display: grid;
+    position: relative;
+    grid-template-columns: auto auto;
+    gap: 20px;
+    background-color: rgba(255, 255, 255, 0.7);
+    border-color: rgba(255, 255, 255, 0.5);
+    border-radius: 20px;
+    backdrop-filter: blur(20px);
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.5);
+    border: 2px;
+    justify-content: center;
+    align-items: center;
+    width: 900px;
+    height: 270px;
+    padding: 20px;
+    margin-top: 30px;
+    margin-bottom: 40px;
+    
+}
+
+.aboutustext {
+    background-color: rgba(255, 255, 255, 0.7);
+    display: block;
+    text-align: center;
+    border: 3px;
+    border-radius: 20px;
+    border-color: rgba(255, 255, 255, 0.5);
+    backdrop-filter: blur(20px);
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.5);
+    justify-content: center;
+    align-items: center;
+    width: 900px;
+    height: 580px;
+    padding: 20px 0;
+    font-size: 20px;
+    margin-bottom: 50px;
+  }
+
+  .grid-container > img{
+    align-items: center;
+  }
+
+  @media screen and (max-width:600px) {
+    section {
+        margin: auto; /* Reset margin for smaller screens */
+        /* max-width: 800px; */
+    }
+
+    .content_wrapper{
+        height: 100vh;
+        background-size: cover;
+    }
+    
+    .msg {
+        margin: auto;
+    }
+
+    .msg h1 {
+        font-size: 2em;
+    }
+
+    .msg p {
+        font-size: 12px;
+    }
+
+    .grid-display{
+        width: 450px;
+        height: 135px;
+        padding: 10px;
+        margin: auto;
+        margin-top: 15px;
+        margin-bottom: 20px;
+    }
+    
+    .grid-display dd{
+        line-height: 1.2;
+        color: #666;
+    }
+    
+    .grid-display dt {
+        font-size: 15pt;
+        font-style: oblique;
+        color: #333;
+        font-weight: bolder;
+    }
+
+    .grid-display dd {
+        font-size: 7pt;
+    }
+    
+    .grid-display img {
+        height: 40px;
+        width: 55px;
+    }
+    .aboutustext {
+        width: 450px;
+        height: 290px;
+        padding: 10px 0;
+        font-size: 10px;
+        margin: auto;
+        margin-bottom: 50px;
+    }
+  }
+
+  @media screen and (min-width:601px) and (max-width:900px) {
+    section {
+        margin: auto; /* Reset margin for smaller screens */
+        /* max-width: 800px; */
+    }
+
+    .content_wrapper{
+        height: 120vh;
+        background-size: cover;
+    }
+    
+    .msg {
+        margin: auto;
+    }
+
+    .msg h1 {
+        font-size: 3em;
+    }
+
+    .msg p {
+        font-size: 20px;
+    }
+
+    .grid-display{
+        width: 600px;
+        height: 180px;
+        padding: 10px;
+        margin: auto;
+        margin-top: 15px;
+        margin-bottom: 20px;
+    }
+    
+    .grid-display dd{
+        line-height: 1.5;
+        color: #666;
+    }
+    
+    .grid-display dt {
+        font-size: 15pt;
+        font-style: oblique;
+        color: #333;
+        font-weight: bolder;
+    }
+
+    .grid-display dd {
+        font-size: 10pt;
+    }
+    
+    .grid-display img {
+        height: 40px;
+        width: 55px;
+    }
+    .aboutustext {
+        width: 600px;
+        height: 360px;
+        padding: 10px 0;
+        font-size: 12px;
+        margin: auto;
+        margin-bottom: 50px;
+    }
+  }
+
+  @media screen and (min-width:901px) and (max-width:1246px) {
+    section {
+        margin: auto; /* Reset margin for smaller screens */
+        /* max-width: 800px; */
+    }
+
+    .content_wrapper{
+        height: 160vh;
+        background-size: cover;
+    }
+    
+    .msg {
+        margin: auto;
+    }
+
+    .msg h1 {
+        font-size: 3em;
+    }
+
+    .msg p {
+        font-size: 20px;
+    }
+
+    .grid-display{
+        width: 800px;
+        height: 239.4px;
+        padding: 10px;
+        margin: auto;
+        margin-top: 15px;
+        margin-bottom: 30px;
+    }
+    
+    .grid-display dd{
+        line-height: 1.5;
+        color: #666;
+    }
+    
+    .grid-display dt {
+        font-size: 25pt;
+        font-style: oblique;
+        color: #333;
+        font-weight: bolder;
+    }
+
+    .grid-display dd {
+        font-size: 14pt;
+    }
+    
+    .grid-display img {
+        height: 80px;
+        width: 110px;
+    }
+    .aboutustext {
+        width: 800px;
+        height: 400px;
+        padding: 10px 0;
+        font-size: 15px;
+        margin: auto;
+        margin-bottom: 50px;
+    }
+  }

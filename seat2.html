@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <link href="basic.css" rel="stylesheet" />
+    <link href="seat.css" rel="stylesheet" />
+    <meta name="keywords" content="ktmb, train, keretapi, transports">
+    <title>KTMG Keretapi Tanah Melayu Go!</title>
+</head>
+
+<body>
+    <div class="container">
+        <h2>Intercity</h2>
+        <h3 id="typeTransport">Transportation Type</h3>
+        <h1 id="route">From Station - To Station</h1>
+        <h5 id="selectedDepartureDate"></h5>
+        <!-- Added element for selected departure date -->
+
+        <section>
+            <div class="center">
+                <div class="tickets">
+                    <div class="seatsSelection">
+                        <div class="seats">
+                            <div class="status">
+                                <div class="status">
+                                    <div class="condition">
+                                        <p>Available</p>
+                                    </div>
+                                    <div class="condition">
+                                        <p>Booked</p>
+                                    </div>
+                                    <div class="condition">
+                                        <p>Select</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="seat-layout">
+                                <div class="all-seats">
+                                    <input type="checkbox" id="I1" />
+                                    <label for="I1" class="seat"></label>
+                                    <input type="checkbox" id="I2" />
+                                    <label for="I2" class="seat"></label>
+                                    <input type="checkbox" id="I3" />
+                                    <label for="I3" class="seat"></label>
+                                    <div class="seat_empty"></div>
+                                    <div class="seat_empty"></div>
+                                    <div class="seat_empty"></div>
+                                    <div class="seat_empty"></div>
+                                    <input type="checkbox" id="I4" />
+                                    <label for="I4" class="seat"></label>
+                                    <input type="checkbox" id="I5" />
+                                    <label for="I5" class="seat"></label>
+                                    <input type="checkbox" id="I6" />
+                                    <label for="I6" class="seat"></label>
+                                    <input type="checkbox" id="I7" />
+                                    <label for="I7" class="seat"></label>
+                                    <input type="checkbox" id="I8" />
+                                    <label for="I8" class="seat"></label>
+                                    <input type="checkbox" id="I9" />
+                                    <label for="I9" class="seat"></label>
+                                    <div class="seat_empty"></div>
+                                    <div class="seat_empty"></div>
+                                    <div class="seat_empty"></div>
+                                    <div class="seat_empty"></div>
+                                    <input type="checkbox" id="I10" />
+                                    <label for="I10" class="seat"></label>
+                                    <input type="checkbox" id="I11" />
+                                    <label for="I11" class="seat"></label>
+                                    <input type="checkbox" id="I12" />
+                                    <label for="I12" class="seat"></label>
+                                    <input type="checkbox" id="I13" />
+                                    <label for="I13" class="seat"></label>
+                                    <input type="checkbox" id="I14" />
+                                    <label for="I14" class="seat"></label>
+                                    <input type="checkbox" id="I15" />
+                                    <label for="I15" class="seat"></label>
+                                    <div class="seat_empty"></div>
+                                    <div class="seat_empty"></div>
+                                    <div class="seat_empty"></div>
+                                    <div class="seat_empty"></div>
+                                    <input type="checkbox" id="I16" />
+                                    <label for="I16" class="seat"></label>
+                                    <input type="checkbox" id="I17" />
+                                    <label for="I17" class="seat"></label>
+                                    <input type="checkbox" id="I18" />
+                                    <label for="I18" class="seat"></label>
+                                    <input type="checkbox" id="I19" />
+                                    <label for="I19" class="seat"></label>
+                                    <input type="checkbox" id="I20" />
+                                    <label for="I20" class="seat"></label>
+                                    <input type="checkbox" id="I21" />
+                                    <label for="I21" class="seat"></label>
+                                    <div class="seat_empty"></div>
+                                    <div class="seat_empty"></div>
+                                    <div class="seat_empty"></div>
+                                    <div class="seat_empty"></div>
+                                    <input type="checkbox" id="I22" />
+                                    <label for="I22" class="seat"></label>
+                                    <input type="checkbox" id="I23" />
+                                    <label for="I23" class="seat"></label>
+                                    <input type="checkbox" id="I24" />
+                                    <label for="I24" class="seat"></label>
+                                    <input type="checkbox" id="I25" />
+                                    <label for="I25" class="seat"></label>
+                                    <input type="checkbox" id="I26" />
+                                    <label for="I26" class="seat"></label>
+                                    <input type="checkbox" id="I27" />
+                                    <label for="I27" class="seat"></label>
+                                    <div class="seat_empty"></div>
+                                    <div class="seat_empty"></div>
+                                    <div class="seat_empty"></div>
+                                    <div class="seat_empty"></div>
+                                    <input type="checkbox" id="I28" />
+                                    <label for="I28" class="seat"></label>
+                                    <input type="checkbox" id="I29" />
+                                    <label for="I29" class="seat"></label>
+                                    <input type="checkbox" id="I30" />
+                                    <label for="I30" class="seat"></label>
+                                    <input type="checkbox" id="I31" />
+                                    <label for="I31" class="seat"></label>
+                                    <input type="checkbox" id="I32" />
+                                    <label for="I32" class="seat"></label>
+                                    <input type="checkbox" id="I33" />
+                                    <label for="I33" class="seat"></label>
+                                    <div class="seat_empty"></div>
+                                    <div class="seat_empty"></div>
+                                    <div class="seat_empty"></div>
+                                    <div class="seat_empty"></div>
+                                    <input type="checkbox" id="I34" />
+                                    <label for="I34" class="seat"></label>
+                                    <input type="checkbox" id="I35" />
+                                    <label for="I35" class="seat"></label>
+                                    <input type="checkbox" id="I36" />
+                                    <label for="I36" class="seat"></label>
+                                    <input type="checkbox" id="I37" />
+                                    <label for="I37" class="seat"></label>
+                                    <input type="checkbox" id="I38" />
+                                    <label for="I38" class="seat"></label>
+                                    <input type="checkbox" id="I39" />
+                                    <label for="I39" class="seat"></label>
+                                    <div class="seat_empty"></div>
+                                    <div class="seat_empty"></div>
+                                    <div class="seat_empty"></div>
+                                    <div class="seat_empty"></div>
+                                    <input type="checkbox" id="I40" />
+                                    <label for="I40" class="seat"></label>
+                                    <input type="checkbox" id="I41" />
+                                    <label for="I41" class="seat"></label>
+                                    <input type="checkbox" id="I42" />
+                                    <label for="I42" class="seat"></label>
+                                    <input type="checkbox" id="I43" />
+                                    <label for="I43" class="seat"></label>
+                                    <input type="checkbox" id="I44" />
+                                    <label for="I44" class="seat"></label>
+                                    <input type="checkbox" id="I45" />
+                                    <label for="I45" class="seat"></label>
+                                    <div class="seat_empty"></div>
+                                    <div class="seat_empty"></div>
+                                    <div class="seat_empty"></div>
+                                    <div class="seat_empty"></div>
+                                    <input type="checkbox" id="I46" />
+                                    <label for="I46" class="seat"></label>
+                                    <input type="checkbox" id="I47" />
+                                    <label for="I47" class="seat"></label>
+                                    <input type="checkbox" id="I48" />
+                                    <label for="I48" class="seat"></label>
+                                    <input type="checkbox" id="I49" />
+                                    <label for="I49" class="seat"></label>
+                                    <input type="checkbox" id="I50" />
+                                    <label for="I50" class="seat"></label>
+                                    <input type="checkbox" id="I51" />
+                                    <label for="I51" class="seat"></label>
+                                    <div class="seat_empty"></div>
+                                    <div class="seat_empty"></div>
+                                    <div class="seat_empty"></div>
+                                    <div class="seat_empty"></div>
+                                    <input type="checkbox" id="I52" />
+                                    <label for="I52" class="seat"></label>
+                                    <input type="checkbox" id="I53" />
+                                    <label for="I53" class="seat"></label>
+                                    <input type="checkbox" id="I54" />
+                                    <label for="I54" class="seat"></label>
+                                    <input type="checkbox" id="I55" />
+                                    <label for="I55" class="seat"></label>
+                                    <input type="checkbox" id="I56" />
+                                    <label for="I56" class="seat"></label>
+                                    <input type="checkbox" id="I57" />
+                                    <label for="I57" class="seat"></label>
+                                    <div class="seat_empty"></div>
+                                    <div class="seat_empty"></div>
+                                    <div class="seat_empty"></div>
+                                    <div class="seat_empty"></div>
+                                    <input type="checkbox" id="I58" />
+                                    <label for="I58" class="seat"></label>
+                                    <input type="checkbox" id="I59" />
+                                    <label for="I59" class="seat"></label>
+                                    <input type="checkbox" id="I60" />
+                                    <label for="I60" class="seat"></label>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="times">
+                            <input type="radio" name="time" id="DI1" value="07:45" checked />
+                            <label for="DI1" class="times-thing">07:45</label>
+                            <input type="radio" name="time" id="DI2" value="08:30" />
+                            <label for="DI2" class="times-thing">08:30</label>
+                            <input type="radio" name="time" id="DI3" value="09:35" />
+                            <label for="DI3" class="times-thing">09:35</label>
+                            <input type="radio" name="time" id="DI4" value="11:00" />
+                            <label for="DI4" class="times-thing">11:00</label>
+                            <input type="radio" name="time" id="DI5" value="12:30" />
+                            <label for="DI5" class="times-thing">12:30</label>
+                            <input type="radio" name="time" id="DI6" value="13:45" />
+                            <label for="DI6" class="times-thing">13:45</label>
+                            <input type="radio" name="time" id="DI7" value="15:00" />
+                            <label for="DI7" class="times-thing">15:00</label>
+                        </div>
+
+                        <div class="times">
+                            <input type="radio" name="time" id="DI8" value="16:15" />
+                            <label for="DI8" class="times-thing">16:15</label>
+                            <input type="radio" name="time" id="DI9" value="17:30" />
+                            <label for="DI9" class="times-thing">17:30</label>
+                            <input type="radio" name="time" id="DI10" value="18:45" />
+                            <label for="DI10" class="times-thing">18:45</label>
+                            <input type="radio" name="time" id="DI11" value="20:00" />
+                            <label for="DI11" class="times-thing">20:00</label>
+                            <input type="radio" name="time" id="DI12" value="21:15" />
+                            <label for="DI12" class="times-thing">21:15</label>
+                            <input type="radio" name="time" id="DI13" value="22:30" />
+                            <label for="DI13" class="times-thing">22:30</label>
+                            <input type="radio" name="time" id="DI14" value="23:45" />
+                            <label for="DI14" class="times-thing">23:45</label>
+                        </div>
+                    </div>
+                    <div class="price">
+                        <div class="total">
+                            <span>
+                                <span class="count">0</span>
+                                Tickets</span>
+                            <div class="amount">0</div>
+                        </div>
+                        <button type="button" id="doneButton">Done</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+</body>
+
+<script src="seat.js"></script>
+<script>
+
+
+    function getTripType() {
+        return localStorage.getItem('tripType');
+    }
+
+    // Get the trip type
+    var tripType = getTripType();
+
+    localStorage.setItem('selectedSeats', JSON.stringify(bookedSeats));
+    localStorage.setItem('ticketInfo', JSON.stringify({
+        fromOption: fromOption,
+        toOption: toOption,
+        departureDate: departureDate,
+        // Add any other ticket information you need to pass
+    }));
+
+    // Set the trip type in localStorage
+    localStorage.setItem('tripType', tripType);
+    // Set the behavior of the "Done" button based on trip type
+    // Set the behavior of the "Done" button based on trip type
+    var doneButton = document.getElementById("doneButton");
+    doneButton.addEventListener("click", function () {
+        // Get the selected seats
+        var selectedSeats = [];
+        var seatCheckboxes = document.querySelectorAll(".seats input[type='checkbox']:checked");
+        seatCheckboxes.forEach(function (checkbox) {
+            selectedSeats.push(checkbox.id);
+        });
+
+        // Get the selected time value
+        var selectedTime = document.querySelector(".times input[type='radio']:checked").value;  //Change on here
+        var seatPageData = {
+            departureDate: departureDate,
+            fromOption: fromOption,
+            toOption: toOption,
+            selectedSeats: selectedSeats,
+            departTime: selectedTime,
+            count: parseInt(document.querySelector(".count").textContent),
+            amount: parseFloat(document.querySelector(".amount").textContent).toFixed(2) // Store amount
+        };
+
+        // Store this object in localStorage
+        localStorage.setItem('seatPageData', JSON.stringify(seatPageData));
+        // Store data in localStorage
+        localStorage.setItem('selectedSeats', JSON.stringify(selectedSeats));
+        localStorage.setItem('selectedTime', selectedTime);
+
+        if (tripType === "Round-Trip") {
+            // Redirect to return1.html for round trip
+            window.location.href = "return2.html";
+        } else if (tripType === "One-Trip") {
+            // Redirect to schedule2.html for one-way trip
+            window.location.href = "receipt.html";
+        }
+    });
+
+    // ---------------------------------------------------------Intercity--------------------------------------------------
+    // Define an array to store the booked seat IDs for Intercity Departure Trip (initially empty)
+    var bookedSeatsIntercity = [];
+
+    // Function to handle seat selection and update booked status for Intercity Departure Trip
+    function handleSeatSelectionIntercity(seatId) {
+        let index = bookedSeatsIntercity.indexOf(seatId);
+
+        // If seat is already booked, disable it and return
+        if (index !== -1) {
+            let seatElement = document.getElementById(seatId);
+            seatElement.checked = false;
+            seatElement.disabled = true;
+            seatElement.nextElementSibling.style.backgroundColor = "grey";
+            return;
+        }
+
+        // If seat is not booked, add it to bookedSeatsIntercity array
+        bookedSeatsIntercity.push(seatId);
+
+        // Update localStorage with the updated bookedSeatsIntercity array
+        localStorage.setItem('bookedSeatsIntercity', JSON.stringify(bookedSeatsIntercity));
+
+        // Update seat status to booked (change background color to grey)
+        let seatElement = document.getElementById(seatId);
+        seatElement.nextElementSibling.style.backgroundColor = "green";
+    }
+
+    // Add event listeners to each seat for Intercity Departure Trip
+    let allSeatsIntercity = document.querySelectorAll(".all-seats input[type='checkbox']");
+    allSeatsIntercity.forEach(seat => {
+        seat.addEventListener("change", () => {
+            let seatId = seat.id;
+            if (seat.checked) {
+                handleSeatSelectionIntercity(seatId);
+            } else {
+                // If user unchecks, remove from bookedSeatsIntercity array
+                let index = bookedSeatsIntercity.indexOf(seatId);
+                if (index !== -1) {
+                    bookedSeatsIntercity.splice(index, 1);
+                    localStorage.setItem('bookedSeatsIntercity', JSON.stringify(bookedSeatsIntercity));
+                }
+                // Update seat status (remove background color)
+                seat.nextElementSibling.style.backgroundColor = ""; // Reset to default
+            }
+        });
+    });
+
+    // Initialize bookedSeatsIntercity from localStorage if available
+    let storedBookedSeatsIntercity = localStorage.getItem('bookedSeatsIntercity');
+    if (storedBookedSeatsIntercity) {
+        bookedSeatsIntercity = JSON.parse(storedBookedSeatsIntercity);
+        // Update seat status for already booked seats for Intercity Departure Trip
+        bookedSeatsIntercity.forEach(seatId => {
+            let seatElement = document.getElementById(seatId);
+            seatElement.checked = true;
+            seatElement.disabled = true;
+            seatElement.nextElementSibling.style.backgroundColor = "grey";
+        });
+    }
+
+    // -------------------------------------------------------------------------------------------------------------
+    // Initialize the KTM array in local storage on page load
+    window.onload = function () {
+        localStorage.setItem('Intercity', JSON.stringify([]));
+    };
+
+    function updateIntercityArray() {
+        const selectedSeatId = event.target.id;
+        let IntercityArray = JSON.parse(localStorage.getItem('Intercity')) || [];
+
+        // Remove the seat if it already exists in the array
+        IntercityArray = IntercityArray.filter(seat => seat !== selectedSeatId);
+
+        // Add the selected seat to the array
+        if (event.target.checked) {
+            IntercityArray.push(selectedSeatId);
+        }
+
+        localStorage.setItem('Intercity', JSON.stringify(IntercityArray));
+    }
+
+    // Add event listeners to all checkboxes to update KTM array on change
+    document.querySelectorAll('input[type="checkbox"]').forEach(checkbox => {
+        checkbox.addEventListener('change', updateIntercityArray);
+    });
+
+    // Book button functionality
+    document.getElementById('bookButton').addEventListener('click', () => {
+        const IntercityArray = JSON.parse(localStorage.getItem('Intercity'));
+        alert('Selected Seats: ' + IntercityArray.join(', '));
+        // Add booking logic here if needed
+    });
+
+    // Done button functionality to ensure KTM array doesn't have same data as selectedSeats and bookedSeatsKTM
+    document.getElementById('doneButton').addEventListener('click', () => {
+        const selectedSeats = [];
+        const bookedSeatsIntercity = []; // Assuming you have a way to populate this array with booked seats
+        document.querySelectorAll('input[type="checkbox"]:checked').forEach(checkbox => {
+            selectedSeats.push(checkbox.id);
+        });
+
+        const IntercityArray = JSON.parse(localStorage.getItem('Intercity'));
+        const filteredIntercityArray = IntercityArray.filter(seat => !selectedSeats.includes(seat) && !bookedSeatsIntercity.includes(seat));
+
+        localStorage.setItem('Intercity', JSON.stringify(filteredKTMArray));
+
+        alert('Filtered Intercity Array: ' + filteredIntercityArray.join(', '));
+    });
+</script>
+
+</html>

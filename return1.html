@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <link href="basic.css" rel="stylesheet" />
+    <link href="seat.css" rel="stylesheet" />
+    <meta name="keywords" content="ktmb, train, keretapi, transports">
+    <title>KTMG Keretapi Tanah Melayu Go!</title>
+
+</head>
+
+<body>
+    <div class="container">
+        <h2 id="typeTransport">Transportation Type</h2>
+        <h1 id="route">From Station - To Station</h1>
+        <h5 id="selectedReturnDate"></h5>
+        <section>
+            <div class="center">
+                <div class="tickets">
+                    <div class="seatsSelection">
+                        <div class="seats">
+                            <div class="status">
+                                <div class="status">
+                                    <div class="condition">
+                                        <p>Available</p>
+                                    </div>
+                                    <div class="condition">
+                                        <p>Booked</p>
+                                    </div>
+                                    <div class="condition">
+                                        <p>Select</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="seat-layout">
+                                <div class="all-seats">
+                                    <input type="checkbox" id="K1" />
+                                    <label for="K1" class="seat"></label>
+                                    <input type="checkbox" id="K2" />
+                                    <label for="K2" class="seat"></label>
+                                    <input type="checkbox" id="K3" />
+                                    <label for="K3" class="seat"></label>
+                                    <div class="seat_empty"></div>
+                                    <div class="seat_empty"></div>
+                                    <div class="seat_empty"></div>
+                                    <div class="seat_empty"></div>
+                                    <input type="checkbox" id="K4" />
+                                    <label for="K4" class="seat"></label>
+                                    <input type="checkbox" id="K5" />
+                                    <label for="K5" class="seat"></label>
+                                    <input type="checkbox" id="K6" />
+                                    <label for="K6" class="seat"></label>
+                                    <input type="checkbox" id="K7" />
+                                    <label for="K7" class="seat"></label>
+                                    <input type="checkbox" id="K8" />
+                                    <label for="K8" class="seat"></label>
+                                    <input type="checkbox" id="K9" />
+                                    <label for="K9" class="seat"></label>
+                                    <div class="seat_empty"></div>
+                                    <div class="seat_empty"></div>
+                                    <div class="seat_empty"></div>
+                                    <div class="seat_empty"></div>
+                                    <input type="checkbox" id="K10" />
+                                    <label for="K10" class="seat"></label>
+                                    <input type="checkbox" id="K11" />
+                                    <label for="K11" class="seat"></label>
+                                    <input type="checkbox" id="K12" />
+                                    <label for="K12" class="seat"></label>
+                                    <input type="checkbox" id="K13" />
+                                    <label for="K13" class="seat"></label>
+                                    <input type="checkbox" id="K14" />
+                                    <label for="K14" class="seat"></label>
+                                    <input type="checkbox" id="K15" />
+                                    <label for="K15" class="seat"></label>
+                                    <div class="seat_empty"></div>
+                                    <div class="seat_empty"></div>
+                                    <div class="seat_empty"></div>
+                                    <div class="seat_empty"></div>
+                                    <input type="checkbox" id="K16" />
+                                    <label for="K16" class="seat"></label>
+                                    <input type="checkbox" id="K17" />
+                                    <label for="K17" class="seat"></label>
+                                    <input type="checkbox" id="K18" />
+                                    <label for="K18" class="seat"></label>
+                                    <input type="checkbox" id="K19" />
+                                    <label for="K19" class="seat"></label>
+                                    <input type="checkbox" id="K20" />
+                                    <label for="K20" class="seat"></label>
+                                    <input type="checkbox" id="K21" />
+                                    <label for="K21" class="seat"></label>
+                                    <div class="seat_empty"></div>
+                                    <div class="seat_empty"></div>
+                                    <div class="seat_empty"></div>
+                                    <div class="seat_empty"></div>
+                                    <input type="checkbox" id="K22" />
+                                    <label for="K22" class="seat"></label>
+                                    <input type="checkbox" id="K23" />
+                                    <label for="K23" class="seat"></label>
+                                    <input type="checkbox" id="K24" />
+                                    <label for="K24" class="seat"></label>
+                                    <input type="checkbox" id="K25" />
+                                    <label for="K25" class="seat"></label>
+                                    <input type="checkbox" id="K26" />
+                                    <label for="K26" class="seat"></label>
+                                    <input type="checkbox" id="K27" />
+                                    <label for="K27" class="seat"></label>
+                                    <div class="seat_empty"></div>
+                                    <div class="seat_empty"></div>
+                                    <div class="seat_empty"></div>
+                                    <div class="seat_empty"></div>
+                                    <input type="checkbox" id="K28" />
+                                    <label for="K28" class="seat"></label>
+                                    <input type="checkbox" id="K29" />
+                                    <label for="K29" class="seat"></label>
+                                    <input type="checkbox" id="K30" />
+                                    <label for="K30" class="seat"></label>
+                                    <input type="checkbox" id="K31" />
+                                    <label for="K31" class="seat"></label>
+                                    <input type="checkbox" id="K32" />
+                                    <label for="K32" class="seat"></label>
+                                    <input type="checkbox" id="K33" />
+                                    <label for="K33" class="seat"></label>
+                                    <div class="seat_empty"></div>
+                                    <div class="seat_empty"></div>
+                                    <div class="seat_empty"></div>
+                                    <div class="seat_empty"></div>
+                                    <input type="checkbox" id="K34" />
+                                    <label for="K34" class="seat"></label>
+                                    <input type="checkbox" id="K35" />
+                                    <label for="K35" class="seat"></label>
+                                    <input type="checkbox" id="K36" />
+                                    <label for="K36" class="seat"></label>
+                                    <input type="checkbox" id="K37" />
+                                    <label for="K37" class="seat"></label>
+                                    <input type="checkbox" id="K38" />
+                                    <label for="K38" class="seat"></label>
+                                    <input type="checkbox" id="K39" />
+                                    <label for="K39" class="seat"></label>
+                                    <div class="seat_empty"></div>
+                                    <div class="seat_empty"></div>
+                                    <div class="seat_empty"></div>
+                                    <div class="seat_empty"></div>
+                                    <input type="checkbox" id="K40" />
+                                    <label for="K40" class="seat"></label>
+                                    <input type="checkbox" id="K41" />
+                                    <label for="K41" class="seat"></label>
+                                    <input type="checkbox" id="K42" />
+                                    <label for="K42" class="seat"></label>
+                                    <input type="checkbox" id="K43" />
+                                    <label for="K43" class="seat"></label>
+                                    <input type="checkbox" id="K44" />
+                                    <label for="K44" class="seat"></label>
+                                    <input type="checkbox" id="K45" />
+                                    <label for="K45" class="seat"></label>
+                                    <div class="seat_empty"></div>
+                                    <div class="seat_empty"></div>
+                                    <div class="seat_empty"></div>
+                                    <div class="seat_empty"></div>
+                                    <input type="checkbox" id="K46" />
+                                    <label for="K46" class="seat"></label>
+                                    <input type="checkbox" id="K47" />
+                                    <label for="K47" class="seat"></label>
+                                    <input type="checkbox" id="K48" />
+                                    <label for="K48" class="seat"></label>
+                                    <input type="checkbox" id="K49" />
+                                    <label for="K49" class="seat"></label>
+                                    <input type="checkbox" id="K50" />
+                                    <label for="K50" class="seat"></label>
+                                    <input type="checkbox" id="K51" />
+                                    <label for="K51" class="seat"></label>
+                                    <div class="seat_empty"></div>
+                                    <div class="seat_empty"></div>
+                                    <div class="seat_empty"></div>
+                                    <div class="seat_empty"></div>
+                                    <input type="checkbox" id="K52" />
+                                    <label for="K52" class="seat"></label>
+                                    <input type="checkbox" id="K53" />
+                                    <label for="K53" class="seat"></label>
+                                    <input type="checkbox" id="K54" />
+                                    <label for="K54" class="seat"></label>
+                                    <input type="checkbox" id="K55" />
+                                    <label for="K55" class="seat"></label>
+                                    <input type="checkbox" id="K56" />
+                                    <label for="K56" class="seat"></label>
+                                    <input type="checkbox" id="K57" />
+                                    <label for="K57" class="seat"></label>
+                                    <div class="seat_empty"></div>
+                                    <div class="seat_empty"></div>
+                                    <div class="seat_empty"></div>
+                                    <div class="seat_empty"></div>
+                                    <input type="checkbox" id="K58" />
+                                    <label for="K58" class="seat"></label>
+                                    <input type="checkbox" id="K59" />
+                                    <label for="K59" class="seat"></label>
+                                    <input type="checkbox" id="K60" />
+                                    <label for="K60" class="seat"></label>
+                                </div>
+                            </div>
+                        </div>
+
+
+                        <div class="times">
+                            <input type="radio" name="time" id="RK1" value="07:40" checked />
+                            <label for="RK1" class="times-thing">07:40</label>
+                            <input type="radio" name="time" id="RK2" value="08:00" />
+                            <label for="RK2" class="times-thing">08:00</label>
+                            <input type="radio" name="time" id="RK3" value="08:55" />
+                            <label for="RK3" class="times-thing">08:55</label>
+                            <input type="radio" name="time" id="RK4" value="09:35" />
+                            <label for="RK4" class="times-thing">9:35</label>
+                            <input type="radio" name="time" id="RK5" value="10:50" />
+                            <label for="RK5" class="times-thing">10:50</label>
+                            <input type="radio" name="time" id="RK6" value="12:00" />
+                            <label for="RK6" class="times-thing">12:00</label>
+                            <input type="radio" name="time" id="RK7" value="13:20" />
+                            <label for="RK7" class="times-thing">13:20</label>
+                        </div>
+
+                        <div class="times">
+                            <input type="radio" name="time" id="RK8" value="14:35" />
+                            <label for="RK8" class="times-thing">14:35</label>
+                            <input type="radio" name="time" id="RK9" value="15:55" />
+                            <label for="RK9" class="times-thing">15:55</label>
+                            <input type="radio" name="time" id="RK10" value="17:00" />
+                            <label for="RK10" class="times-thing">17:00</label>
+                            <input type="radio" name="time" id="RK11" value="17:30" />
+                            <label for="RK11" class="times-thing">17:30</label>
+                            <input type="radio" name="time" id="RK12" value="19:00" />
+                            <label for="RK12" class="times-thing">19:00</label>
+                            <input type="radio" name="time" id="RK13" value="19:40" />
+                            <label for="RK13" class="times-thing">19:40</label>
+                            <input type="radio" name="time" id="RK14" value="21:40" />
+                            <label for="RK14" class="times-thing">21:40</label>
+                        </div>
+                    </div>
+                    <div class="price">
+                        <div class="total">
+                            <span>
+                                <span class="count">0</span>
+                                Tickets</span>
+                            <div class="amount">0</div>
+                        </div>
+                        <button type="button" id="doneButton">Done</button>
+                    </div>
+                </div>
+
+            </div>
+    </div>
+    </section>
+    </div>
+</body>
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+        var ticketingData = JSON.parse(localStorage.getItem('ticketing_data'));
+        var price = ticketingData.price; // Initialize price from ticketing data
+
+        // Update elements with retrieved data
+        document.getElementById("typeTransport").textContent = ticketingData.typeTransport;
+        document.getElementById("route").textContent = `${ticketingData.toOption} - ${ticketingData.fromOption}`;
+        document.getElementById("selectedReturnDate").textContent = ticketingData.returnDate;
+
+        // Initialize amount to 0
+        document.querySelector(".amount").textContent = "0.00";
+
+        // Add event listeners to checkboxes to update amount
+        document.querySelectorAll(".seats input[type='checkbox']").forEach(function (seat) {
+            seat.addEventListener('change', function () {
+                updateAmount();
+            });
+        });
+
+        function updateAmount() {
+            let KTMReturnArray = JSON.parse(localStorage.getItem('KTMReturn')) || [];
+            let amount = KTMReturnArray.length * price; // Update amount based on selected seats
+            document.querySelector(".amount").textContent = amount.toFixed(2);
+            document.querySelector(".count").textContent = KTMReturnArray.length;
+        }
+
+        // Add event listener to "Done" button
+        document.getElementById("doneButton").addEventListener("click", () => {
+            // Get selected seats
+            let selectedSeats = [];
+            document.querySelectorAll(".seats input[type='checkbox']:checked").forEach(seat => {
+                selectedSeats.push(seat.id);
+            });
+
+            // Get the selected time value
+            var selectedTime = document.querySelector(".times input[type='radio']:checked").value;  //Change on here
+
+            localStorage.setItem('ticketing_data', JSON.stringify({
+                typeTrip: "Round-Trip", // Include typeTrip information
+                typeTransport: ticketingData.typeTransport,
+                fromOption: ticketingData.fromOption,
+                toOption: ticketingData.toOption,
+                returnDate: ticketingData.returnDate,
+                price: price,
+                count: selectedSeats.length, // Store count of selected seats
+                amount: parseFloat(document.querySelector(".amount").textContent).toFixed(2), // Store amount
+                returnTime: selectedTime // Store selected return time
+            }));
+
+            // Redirect to receipt.html
+            window.location.href = "receipt.html";
+        });
+    });
+
+    // ---------------------------------------------Return Trip KTM-----------------------------------------------
+    // Define an array to store the booked seat IDs for KTM Return Trip (initially empty)
+    var bookedSeatsKTMReturn = [];
+
+    // Function to handle seat selection and update booked status for KTM Return Trip
+    function handleSeatSelectionKTMReturn(seatId) {
+        let index = bookedSeatsKTMReturn.indexOf(seatId);
+
+        // If seat is already booked, disable it and return
+        if (index !== -1) {
+            let seatElement = document.getElementById(seatId);
+            seatElement.checked = false;
+            seatElement.disabled = true;
+            seatElement.nextElementSibling.style.backgroundColor = "grey";
+            return;
+        }
+
+        // If seat is not booked, add it to bookedSeatsKTMReturn array
+        bookedSeatsKTMReturn.push(seatId);
+
+        // Update localStorage with the updated bookedSeatsKTMReturn array
+        localStorage.setItem('bookedSeatsKTMReturn', JSON.stringify(bookedSeatsKTMReturn));
+
+        // Update seat status to booked (change background color to grey)
+        let seatElement = document.getElementById(seatId);
+        seatElement.nextElementSibling.style.backgroundColor = "green";
+    }
+
+    // Add event listeners to each seat for KTM Return Trip
+    let allSeatsKTMReturn = document.querySelectorAll(".all-seats input[type='checkbox']");
+    allSeatsKTMReturn.forEach(seat => {
+        seat.addEventListener("change", () => {
+            let seatId = seat.id;
+            if (seat.checked) {
+                handleSeatSelectionKTMReturn(seatId);
+            } else {
+                // If user unchecks, remove from bookedSeatsKTMReturn array
+                let index = bookedSeatsKTMReturn.indexOf(seatId);
+                if (index !== -1) {
+                    bookedSeatsKTMReturn.splice(index, 1);
+                    localStorage.setItem('bookedSeatsKTMReturn', JSON.stringify(bookedSeatsKTMReturn));
+                }
+                // Update seat status (remove background color)
+                seat.nextElementSibling.style.backgroundColor = ""; // Reset to default
+            }
+        });
+    });
+
+    // Initialize bookedSeatsKTMReturn from localStorage if available
+    let storedBookedSeatsKTMReturn = localStorage.getItem('bookedSeatsKTMReturn');
+    if (storedBookedSeatsKTMReturn) {
+        bookedSeatsKTMReturn = JSON.parse(storedBookedSeatsKTMReturn);
+        // Update seat status for already booked seats for KTM Return Trip
+        bookedSeatsKTMReturn.forEach(seatId => {
+            let seatElement = document.getElementById(seatId);
+            seatElement.checked = true;
+            seatElement.disabled = true;
+            seatElement.nextElementSibling.style.backgroundColor = "grey";
+        });
+    }
+
+    // --------------------------------------------------------------------------------------------------
+    // Initialize the KTM array in local storage on page load
+    window.onload = function () {
+        localStorage.setItem('KTMReturn', JSON.stringify([]));
+    };
+
+    function updateKTMReturnArray() {
+        const selectedSeatId = event.target.id;
+        let KTMReturnArray = JSON.parse(localStorage.getItem('KTMReturn')) || [];
+
+        // Remove the seat if it already exists in the array
+        KTMReturnArray = KTMReturnArray.filter(seat => seat !== selectedSeatId);
+
+        // Add the selected seat to the array
+        if (event.target.checked) {
+            KTMReturnArray.push(selectedSeatId);
+        }
+
+        localStorage.setItem('KTMReturn', JSON.stringify(KTMReturnArray));
+    }
+
+    // Add event listeners to all checkboxes to update KTM array on change
+    document.querySelectorAll('input[type="checkbox"]').forEach(checkbox => {
+        checkbox.addEventListener('change', updateKTMReturnArray);
+    });
+
+    // Book button functionality
+    document.getElementById('bookButton').addEventListener('click', () => {
+        const KTMReturnArray = JSON.parse(localStorage.getItem('KTMReturn'));
+        alert('Selected Seats: ' + KTMReturnArray.join(', '));
+        // Add booking logic here if needed
+    });
+
+    // Done button functionality to ensure KTM array doesn't have same data as selectedSeats and bookedSeatsKTM
+    document.getElementById('doneButton').addEventListener('click', () => {
+        const selectedSeats = [];
+        const bookedSeatsKTMReturn = []; // Assuming you have a way to populate this array with booked seats
+        document.querySelectorAll('input[type="checkbox"]:checked').forEach(checkbox => {
+            selectedSeats.push(checkbox.id);
+        });
+
+        const KTMReturnArray = JSON.parse(localStorage.getItem('KTMReturn'));
+        const filteredKTMReturnArray = KTMReturnArray.filter(seat => !selectedSeats.includes(seat) && !bookedSeatsKTM.includes(seat));
+
+        localStorage.setItem('KTMReturn', JSON.stringify(filteredKTMReturnArray));
+
+        alert('Filtered KTM Return Array: ' + filteredKTMReturnArray.join(', '));
+    });
+</script>
+
+</html>

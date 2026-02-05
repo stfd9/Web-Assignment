@@ -1,0 +1,904 @@
+@import url("basic.css");
+@import url('https://fonts.googleapis.com/css2?family=Passion+One:wght@400;700;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Philosopher:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+:root {
+  --first-color: hsl(82, 60%, 28%);
+  --title-color: hsl(0, 0%, 15%);
+  --text-color: hsl(0, 0%, 35%);
+  --body-color: hsl(0, 0%, 95%);
+  --container-color: hsl(0, 0%, 100%);
+  --body-font: "Poppins", sans-serif;
+  --h2-font-size: 1.25rem;
+  --small-font-size: .813rem;
+  --primary-color: #3d5cb8;
+  --text-dark: #0f172a;
+  --text-light: #64748b;
+  --white: #ffffff;
+  --max-width: 1200px;
+}
+
+
+body {
+  font-family: var(--body-font);
+  background-color: var(--body-color);
+  color: var(--text-color);
+}
+
+.main-container{
+  font-family: "Philosopher", sans-serif;
+}
+
+.main {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: left;
+  flex-flow: column;
+  position: relative;
+  z-index: 0;
+  border-bottom: 1px;
+}
+
+.main .content {
+  text-align: center;
+  width: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+.main .content h3 {
+  font-size: 3.8rem;
+  color: #fff;
+  text-transform: uppercase;
+  text-shadow: 0 0.3rem 0.5rem rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.main .content p {
+  font-size: 1.6rem;
+  color: #fff;
+  text-transform: uppercase;
+  text-shadow: 0 0.3rem 0.5rem rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.main .video-container video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: -1;
+  bottom: 70px;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/*========== Responsive typography ==========*/
+@media screen and (min-width: 1120px) {
+  :root {
+    --h2-font-size: 1.5rem;
+    --small-font-size: .875rem;
+  }
+}
+
+
+
+.image_adjust{
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+/*=============== CARD ===============*/
+.card {
+  display: grid;
+  position: relative;
+  place-items: center;
+  margin-inline: 3rem;
+  padding-block: 5rem;
+
+}
+
+.card h1 {
+  text-align: center;
+  padding-bottom: 20px;
+}
+
+
+.cardContainer {
+  display: flex;
+  /* Display card articles in a row */
+  transition: transform 0.3s ease;
+  /* Smooth transition for sliding effect */
+  justify-content: space-between;
+  /* Distribute space evenly */
+  margin: 0 auto;
+  /* Center the container */
+  width: calc(100% - 200px);
+  /* Adjust for button widths */
+  margin-bottom: 50px;
+}
+
+.cardArticle {
+  position: relative;
+  overflow: hidden;
+  flex: 0 0 calc(33.33% - 90px);
+  /* Adjust card width and margin */
+  box-shadow: rgba(0, 0, 0, 0.3) 0px 19px 38px, rgba(0, 0, 0, 0.22) 0px 15px 12px;
+  border-radius: 1.5rem;
+}
+
+.cardArticle img{
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+/* Center the first three card articles */
+.cardContainer.centered {
+  justify-content: center;
+}
+
+.cardImg {
+  width: 340px;
+  height: 328px;
+  border-radius: 1.5rem;
+}
+
+.cardInfo {
+  width: 280px;
+  background-color: var(--container-color);
+  padding: 1.5rem 2rem;
+  box-shadow: 0 8px 24px hsla(0, 0%, 0%, .15);
+  border-radius: 1rem;
+  position: absolute;
+  bottom: -9rem;
+  left: 0;
+  right: 0;
+  margin-inline: auto;
+  opacity: 0;
+  transition: opacity 1s 1s;
+}
+
+.cardDescription {
+  display: block;
+  font-size: var(--small-font-size);
+  margin-bottom: .25rem;
+}
+
+.cardTitle {
+  font-size: var(--h2-font-size);
+  font-weight: 500;
+  color: var(--title-color);
+  margin-bottom: .75rem;
+}
+
+.cardBtn {
+  text-decoration: none;
+  font-size: var(--small-font-size);
+  font-weight: 500;
+  color: var(--first-color);
+}
+
+.cardBtn:hover {
+  text-decoration: underline;
+}
+
+/* Naming animations in hover */
+.cardArticle:hover .cardInfo {
+  animation: show-data 1s forwards;
+  opacity: 1;
+  transition: opacity .3s;
+}
+
+.cardArticle:hover {
+  animation: remove-overflow 2s forwards;
+}
+
+.cardArticle:not(:hover) {
+  animation: show-overflow 2s forwards;
+}
+
+.cardArticle:not(:hover) .cardInfo {
+  animation: remove-data 1s forwards;
+}
+
+/* Card animation */
+@keyframes show-data {
+  50% {
+    transform: translateY(-12rem);
+  }
+
+  100% {
+    transform: translateY(-7rem);
+  }
+}
+
+@keyframes remove-overflow {
+  to {
+    overflow: initial;
+  }
+}
+
+@keyframes remove-data {
+  0% {
+    transform: translateY(-7rem);
+  }
+
+  50% {
+    transform: translateY(-10rem);
+  }
+
+  100% {
+    transform: translateY(.5rem);
+  }
+}
+
+@keyframes show-overflow {
+  0% {
+    overflow: initial;
+    pointer-events: none;
+  }
+
+  50% {
+    overflow: hidden;
+  }
+}
+
+/* For small devices */
+@media screen and (max-width: 340px) {
+  .card {
+    margin-inline: 1rem;
+  }
+
+  .cardInfo {
+    width: 250px;
+    padding: 1rem;
+  }
+}
+
+/* For medium devices */
+@media screen and (min-width: 768px) {
+  .cardContainer {
+    grid-template-columns: repeat(2, 1fr);
+    column-gap: 12rem;
+  }
+}
+
+/* For large devices */
+@media screen and (min-width: 1120px) {
+  .cardContainer {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .cardImg {
+    width: 348px;
+  }
+
+  .cardInfo {
+    width: 316px;
+    padding-inline: 2.5rem;
+  }
+}
+
+.card-slider-container {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  justify-content: center;
+  align-items: center;
+}
+
+.slider-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 1;
+  background: none;
+  padding: 8px 16px;
+  border: none;
+  cursor: pointer;
+  margin: 0 10px;
+  /* Add margin between buttons */
+}
+
+.slider-btn img {
+  width: 30px;
+  /* Adjust size as needed */
+  height: 30px;
+  /* Adjust size as needed */
+  /* border: solid 1px; */
+}
+
+#prevBtn {
+  left: 10px;
+}
+
+#nextBtn {
+  right: 10px;
+}
+
+.service h1 {
+  font-size: 3rem;
+  text-align: center;
+  text-decoration: underline;
+}
+
+.service img{
+  box-shadow: rgba(6, 24, 44, 0.4) 0px 0px 0px 2px, rgba(6, 24, 44, 0.65) 0px 4px 6px -1px, rgba(255, 255, 255, 0.08) 0px 1px 0px inset;
+}
+
+.servicetext{
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 1.5rem;
+}
+
+.service img {
+  align-items: center;
+  justify-content: center;
+}
+
+.section_container {
+  max-width: var(--max-width);
+  margin: auto;
+  padding: 5rem 1rem;
+}
+
+.section_container .subheader {
+  margin-bottom: 1rem;
+  text-align: center;
+  font-weight: 600;
+  color: var(--text-dark);
+  letter-spacing: 5px;
+}
+
+.section_container .section_header {
+  text-align: center;
+  font-size: 3rem;
+  line-height: 4rem;
+  margin-bottom: 1rem;
+
+}
+
+.section_container .section_description {
+  color: var(--text-light);
+  text-align: center;
+}
+
+.plan {
+  margin-top: 4rem;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+}
+
+.plan_content .plan_number {
+  display: inline-block;
+  padding: 5px 15px;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  color: var(--white);
+  background-color: var(--primary-color);
+  border-radius: 2rem;
+}
+
+.plan_content .plan_number:nth-child(4) {
+  background-color: #e98b6d;
+}
+
+.plan_content .plan_number:nth-child(7) {
+  background-color: #ffcca3;
+}
+
+.plan_content h4 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: var(--text-dark);
+  margin-bottom: 0.5rem;
+}
+
+.plan_content p {
+  color: var(--text-light);
+  margin-bottom: 2rem;
+}
+
+.plan_image {
+  position: relative;
+}
+
+.plan_image img {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  border-radius: 10rem;
+  box-shadow: 5px 5px 20px rgba(0, 0, 0, 0.2);
+}
+
+.plan_image img:nth-child(1) {
+  max-width: 250px;
+  transform: translate(calc(-50% - 9rem), calc(-50% + 5rem));
+  z-index: 3;
+}
+
+.plan_image img:nth-child(2) {
+  max-width: 260px;
+  transform: translate(-50%, calc(-50% - 5rem));
+  z-index: 2;
+}
+
+.plan_image img:nth-child(3) {
+  max-width: 230px;
+  transform: translate(calc(-50% + 9rem), calc(-50% + 5rem));
+}
+
+.about {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 3rem;
+  margin-top: 100px;
+  margin-bottom: 100px;
+}
+
+.about .about_image {
+  flex: 1 41rem;
+}
+
+.about .about_image img {
+  height: 500px;
+  width: 700px;
+  padding-left: 100px;
+}
+
+.about .about_content {
+  flex: 1 1 41rem;
+  text-align: center;
+  padding-right: 100px;
+}
+
+.about .about_content h3 {
+  font-size: 3rem;
+  color: black;
+}
+
+.about .about_content p {
+  font-size: 1.1rem;
+  color: #777;
+  line-height: 2;
+  padding: 1rem 0;
+}
+
+.about .about_content .icon_container {
+  margin-top: 2rem;
+  display: flex;
+  gap: 2rem;
+  align-items: flex-end;
+  padding-right: 10px;
+}
+
+
+.about .about_content .icon_container .image_icon {
+  background: #eee;
+  padding: 2rem;
+  box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+
+.about .about_content .icon_container .image_icon img {
+  margin-bottom: 2rem;
+}
+
+.about .about_content .icon_container .image_icon span {
+  font-size: 1rem;
+  color: #777;
+  display: block;
+}
+
+
+.section_head {
+  font-size: 3rem;
+  font-weight: 600;
+  color: #333333;
+  text-align: center;
+}
+
+.client {
+  background-color: #d6d6d6;
+}
+
+.client_grid {
+  margin-top: 4rem;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}
+
+.client .client_container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 5rem 1rem;
+}
+
+
+.client_card {
+  padding: 2rem;
+  background-color: white;
+  border-radius: 1rem;
+  box-shadow: rgba(50, 50, 93, 0.25) 0px 50px 100px -20px, rgba(0, 0, 0, 0.3) 0px 30px 60px -30px, rgba(10, 37, 64, 0.35) 0px -2px 6px 0px inset;
+}
+
+.client_card img {
+  max-width: 80px;
+  margin: auto;
+  margin-bottom: 1rem;
+  border-radius: 100%;
+}
+
+.client_card p {
+  text-align: center;
+  color: #767268;
+}
+
+.client_card h3 {
+  font-size: 1.5rem;
+  color: black;
+  text-align: center;
+}
+
+.client_card span {
+  font-size: 1.5rem;
+  color: #8e44ad;
+  display: block;
+  text-align: center;
+}
+
+@media screen and (max-width: 1000px) {
+  .main .content h3 {
+    font-size: 40px;
+  }
+
+  .main .content p {
+    font-size: 20px;
+  }
+
+  .plan_image {
+    display: none;
+  }
+
+  .plan_content {
+    grid-column: span 2; /* Span the text content across both columns */
+    text-align: center; /* Center align the text content */
+  }
+
+  .cardContainer {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch; /* For smooth scrolling on iOS */
+    scrollbar-width: none; /* Hide scrollbar */
+    -ms-overflow-style: none; /* Hide scrollbar on IE and Edge */
+    height: 340px;
+    width: 600px;
+  }
+
+  .cardArticle {
+    flex: 0 0 auto;
+    margin-right: 10px; /* Adjust spacing between cards */
+    scroll-snap-align: start;
+    margin-bottom: 40px;
+    box-shadow: none;
+  }
+
+  #prevBtn,
+  #nextBtn {
+    display: none; /* Hide arrows */
+  }
+
+  .service h1 {
+    font-size: 25px;
+  }
+
+  .service h3 {
+    display: none;
+  }
+
+  .service img {
+    margin-top: 10px;
+  }
+
+  .about {
+    padding: 0; /* Remove padding */
+    margin: 0; /* Remove margin */
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .about .about_image {
+    max-width: 100%; /* Make the image responsive */
+  }
+
+  .about .about_image img {
+    width: 100%; /* Make the image responsive */
+    height: auto; /* Ensure aspect ratio is maintained */
+    margin-top: 40px;
+    margin-left: -40px;
+  }
+
+  .about .about_content {
+    max-width: 100%; /* Make the content responsive */
+  }
+
+  .about .about_content h3 {
+    font-size: 2rem; /* Adjust heading size */
+    margin-top: 1rem; /* Add some space between heading and paragraph */
+    text-align: center;
+    margin-left: 100px;
+  }
+
+  .about .about_content p {
+    font-size: 1rem; /* Adjust paragraph size */
+    line-height: 1.4; /* Adjust line height */
+    margin-left: 100px;
+  }
+
+  .icon_container {
+    display: flex;
+    flex-wrap: wrap; /* Allow items to wrap to the next line */
+    justify-content: center; /* Center align items horizontally */
+    gap: 20px; /* Add some spacing between items */
+    padding: 20px; /* Add padding to the container */
+    margin-top: 20px; /* Add some space at the top */
+    margin-left: 100px;
+  }
+
+  .image_icon {
+    flex: 0 0 calc(50% - 20px); /* Each item takes 50% width with spacing */
+    text-align: center; /* Center align content */
+    padding: 10px; /* Add padding for spacing */
+    box-sizing: border-box; /* Include padding in width calculation */
+    display: flex; /* Enable flexbox for vertical centering */
+    flex-direction: column; /* Stack text vertically */
+    align-items: center; /* Center text horizontally */
+    height: 240px; /* Set a fixed height for consistent alignment */
+    padding-left: 20px;
+  }
+  
+  .image_icon img {
+    max-width: 100%; /* Make the images responsive */
+    height: auto; /* Ensure aspect ratio is maintained */
+    display: block; /* Remove default inline alignment */
+    margin: auto; /* Center align images */
+  }
+  
+  .image_icon span {
+    font-size: 12px; /* Adjust font size */
+    display: block; /* Ensure spans appear on a new line */
+    margin-top: auto; /* Push text to the bottom */
+  }
+
+  .client_container h2 {
+    font-size: 30px;
+  }
+
+  .client {
+    padding: 50px 0;
+    background-color: #f9f9f9;
+  }
+
+  .client_container {
+      width: 80%;
+      margin: 0 auto;
+  }
+
+  .section_head {
+      text-align: center;
+      font-size: 2rem;
+      margin-bottom: 30px;
+  }
+
+  .client_grid {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .client_card {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Center items horizontally */
+  }
+
+  .client_card .image_adjust {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center; /* Center the image horizontally */
+    align-items: center; /* Center the image vertically */
+  }
+  
+  .stars {
+    display: flex;
+    justify-content: center; /* Center items horizontally */
+  }
+
+  .stars img {
+    width: 100px;
+  }
+
+  .comment {
+    font-size: 1rem;
+    color: #777;
+    margin-top: auto;
+  }
+}
+
+@media screen and (min-width: 1001px) and (max-width:1300px){
+  .main .content h3 {
+    font-size: 40px;
+  }
+
+  .main .content p {
+    font-size: 20px;
+  }
+
+  .plan_image {
+    display: none;
+  }
+
+  .plan_content {
+    grid-column: span 2; /* Span the text content across both columns */
+    text-align: center; /* Center align the text content */
+  }
+
+  .cardContainer {
+    height: 340px;
+    width: 600px;
+  }
+
+  .cardArticle {
+    flex: 0 0 auto;
+    margin-right: 10px; /* Adjust spacing between cards */
+    scroll-snap-align: start;
+    margin-bottom: 40px;
+  }
+
+  .service h1 {
+    font-size: 25px;
+  }
+
+  .service h3 {
+    display: none;
+  }
+
+  .service img {
+    margin-top: 10px;
+  }
+
+  .about {
+    padding: 0; /* Remove padding */
+    margin: 0; /* Remove margin */
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .about .about_image {
+    max-width: 100%; /* Make the image responsive */
+  }
+
+  .about .about_image img {
+    width: 100%; /* Make the image responsive */
+    height: auto; /* Ensure aspect ratio is maintained */
+    margin-top: 40px;
+    margin-left: -40px;
+  }
+
+  .about .about_content {
+    max-width: 100%; /* Make the content responsive */
+  }
+
+  .about .about_content h3 {
+    font-size: 2rem; /* Adjust heading size */
+    margin-top: 1rem; /* Add some space between heading and paragraph */
+    text-align: center;
+    margin-left: 100px;
+  }
+
+  .about .about_content p {
+    font-size: 1rem; /* Adjust paragraph size */
+    line-height: 1.4; /* Adjust line height */
+    margin-left: 100px;
+  }
+
+  .icon_container {
+    display: flex;
+    flex-wrap: wrap; /* Allow items to wrap to the next line */
+    justify-content: center; /* Center align items horizontally */
+    gap: 20px; /* Add some spacing between items */
+    padding: 20px; /* Add padding to the container */
+    margin-top: 20px; /* Add some space at the top */
+    margin-left: 100px;
+  }
+
+  .image_icon {
+    flex: 0 0 calc(50% - 20px); /* Each item takes 50% width with spacing */
+    text-align: center; /* Center align content */
+    padding: 10px; /* Add padding for spacing */
+    box-sizing: border-box; /* Include padding in width calculation */
+    display: flex; /* Enable flexbox for vertical centering */
+    flex-direction: column; /* Stack text vertically */
+    align-items: center; /* Center text horizontally */
+    height: 240px; /* Set a fixed height for consistent alignment */
+  }
+  
+  .image_icon img {
+    max-width: 100%; /* Make the images responsive */
+    height: auto; /* Ensure aspect ratio is maintained */
+    display: block; /* Remove default inline alignment */
+    margin: 0 auto; /* Center align images */
+  }
+  
+  .image_icon span {
+    font-size: 12px; /* Adjust font size */
+    display: block; /* Ensure spans appear on a new line */
+    margin-top: auto; /* Push text to the bottom */
+  }
+
+  .client_container h2 {
+    font-size: 30px;
+  }
+
+  .client {
+    padding: 50px 0;
+    background-color: #f9f9f9;
+  }
+
+  .client_container {
+      width: 80%;
+      margin: 0 auto;
+  }
+
+  .section_head {
+      text-align: center;
+      font-size: 2rem;
+      margin-bottom: 30px;
+  }
+
+  .client_grid {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .client_card {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Center items horizontally */
+  }
+
+  .client_card .image_adjust {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center; /* Center the image horizontally */
+    align-items: center; /* Center the image vertically */
+  }
+  
+  .stars {
+    display: flex;
+    justify-content: center; /* Center items horizontally */
+  }
+
+  .stars img {
+    width: 100px;
+  }
+
+  .comment {
+    font-size: 1rem;
+    color: #777;
+    margin-top: auto;
+  }
+}

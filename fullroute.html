@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8" />
+  <!--CSS-->
+  <link href="basic.css" rel="stylesheet" />
+  <link href="schedule.css" rel="stylesheet" />
+  <link href="fullroute.css" rel="stylesheet" />
+  <meta name="keywords" content="ktmb, train, keretapi, transports" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KTMG Keretapi Tanah Melayu Go!</title>
+
+  <style>
+    /* Additional styles for dark background */
+    .dark_background {
+      background-color: rgba(0, 0, 0, 0.7);
+      transition: background-color 0.6s ease;
+    }
+
+    /* Additional styles for timetable */
+    .timetable .collapsible_topic {
+      color: white;
+    }
+  </style>
+
+</head>
+
+<body>
+  <nav>
+    <div class="nav_bar">
+      <img src="image/menu.png" alt="sidebaer" class="sidebarOpen" />
+      <a href="main.html"><img src="image/icon.png" alt="" class="logo" /></a>
+      <div class="menu">
+        <div class="side_menu">
+          <span class="logo"><a href="main.html">KTMG</a></span>
+          <i class="bx bx-x siderbarClose"></i>
+        </div>
+        <ul class="nav_link">
+          <li><a href="main.html">Home</a></li>
+          <li><a href="ticket.html">Ticketing</a></li>
+          <li><a href="map.html">Route & Timetable</a></li>
+          <li><a href="login.html">Login</a></li>
+        </ul>
+      </div>
+
+      <div class="darkLight">
+        <div class="dark_light">
+        </div>
+        <div class="profile_icon">
+          <img src="image/user_w.png" alt="" class="user_w" onclick="window.location.href='profile.html'">
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <div class="fullRoute_wrapper">
+    <h1 class="topic">KTM Full Route Map</h1>
+    <div class="fullRoute_container">
+      <div id="fullRoute_card" class="fullRoute_card">
+        <div class="front">
+          <div class="route_map">
+            <img src="route_img/KTM Full Route Map.png" alt="KTMG Full Route Map">
+          </div>
+        </div>
+
+        <div class="back">
+          <img src="image/icon.png" alt="KTMG Icon">
+          <div class="description">
+            <div class="introduction">
+              <h2>Negaraku</h2>
+              <p>Negaraku</p>
+              <p>Tanah tumpahnya darahku</p>
+              <p>Rakyat hidup</p>
+              <p>Bersatu dan maju</p>
+              <br>
+              <p>Rahmat bahagia</p>
+              <p>Tuhan kurniakan</p>
+              <p>Raja kita</p>
+              <p>Selamat bertakhta</p>
+              <br>
+              <p>Rahmat bahagia</p>
+              <p>Tuhan kurniakan</p>
+              <p>Raja kita</p>
+              <p>Selamat bertakhta</p>
+            </div>
+
+            <div class="quote">
+              <p>"MALAYSIA MADANI"</p>
+              <p>"BERKHIDMAT UNTUK NEGARA"</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <span class="click_prompt">Click image to view description</span>
+  </div>
+
+  <div>
+    <table class="link">
+      <tr>
+        <th colspan="2">Click to Download</th>
+      </tr>
+      <tr>
+        <th>1.</th>
+        <td><a target="_blank" href="PDF/Full Route Map.pdf">KTM FULL ROUTE MAP</a></td>
+      </tr>
+    </table>
+  </div>
+
+  <div class="spacing"></div>
+
+  <footer>
+    <div class="container">
+      <div class="row">
+        <div class="f-col">
+          <h4>About KTMG</h4>
+          <ul>
+            <li><a href="corporate.html">Corporate</a></li>
+            <li><a href="aboutus.html">About Us</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="feedback.html">Feedback Form</a></li>
+          </ul>
+        </div>
+        <div class="f-col"> 
+          <h4>Timetable</h4>
+          <ul>
+            <li><a href="ktm.html">KTM Komuter</a></li>
+            <li><a href="ets.html">Electric Train Services(ETS)</a></li>
+            <li><a href="intercity.html">KTM Intercity</a></li>
+          </ul>
+        </div>
+        <div class="f-col">
+          <h4>Social Media</h4>
+          <div id="info">
+            <div class="address">
+              <p>KTMG Corporate Headquarters,</p>
+              <p>Jalan Genting Kelang,</p>
+              <p>53000 Wilayah Persekeutuan,</p>
+              <p>Kuala Lumpur</p>
+            </div>
+
+            <div class="contact">
+              <p>&nbsp;</p>
+              <p>&#9743;Phone:<a href="tel:+6031234567"> +603-1234567</a></p>
+              <p>&#9993; Email :<a href="mailto:service@ktmb.com.my"> service@ktmb.com.my</a></p>
+              <p>Operation time: 8:00am - 12.00am</p>
+            </div>
+          </div>
+          <div class="soc">
+            <a href="https://www.facebook.com/ktmberhad/" target="_blank"><img src="image/facebook.png" alt="facebook"
+                class="fb"></a>
+            <a href="https://www.instagram.com/ktmbofficial/?hl=en" target="_blank"><img src="image/instagram.png"
+                alt="instagram" class="ig"></a>
+            <a href="https://www.youtube.com/KTMBRailChannel" target="_blank"><img src="image/youtube.png" alt="youtube"
+                class="yt"></a>
+            <a href="https://twitter.com/ktm_berhad?lang=en" target="_blank"><img src="image/X.png" alt="twitter"
+                class="twitter" width="35px" height="39px"></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+<div class="copyr">
+    <p>2018 All Rights Reserved KTM Berhad, KTM Berhad Shall Not Be Liable For Any Loss Or Damage Caused By The
+        Usage Of Any Information Obtained From This Site.</p>
+    <p>&copy; Copyright 2018 By KTM Berhad</p>
+</div>
+</body>
+
+<script src="basic.js"></script>
+<script src="collapsible.js"></script>
+<script>
+  const card = document.getElementById("fullRoute_card");
+  let isFlipped = false;
+
+  card.addEventListener("click", function () {
+    if (!isFlipped) {
+      this.classList.add("flip");
+      document.body.classList.add("dark_background"); // Add dark background
+      document.querySelectorAll(".topic, .click_prompt, .timetable, .intercity, .table_topic, .link, .link a").forEach(topic => topic.style.color = "white"); // Change font color of collapsible topics to white
+
+    } else {
+      this.classList.remove("flip");
+      document.body.classList.remove("dark_background"); // Remove dark background
+      document.querySelectorAll(".topic, .click_prompt, .timetable, .intercity, .table_topic, .link, .link a").forEach(topic => topic.style.color = ""); // Reset font color of collapsible topics
+
+    }
+    isFlipped = !isFlipped;
+  });
+</script>
+
+</html>

@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8" />
+    <!--CSS-->
+    <link href="main.css" rel="stylesheet" />
+    <meta name="keywords" content="ktmb, train, keretapi, transports">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KTMG Keretapi Tanah Melayu Go!</title>
+    <script src="script.js" defer></script>
+    <script src="main.js" defer></script>
+</head>
+
+<body>
+    <nav>
+        <div class="nav_bar">
+            <img src="image/menu.png" alt="sidebaer" class="sidebarOpen" />
+            <a href="main.html"><img src="image/icon.png" alt="" class="logo" /></a>
+            <div class="menu">
+                <div class="side_menu">
+                    <span class="logo"><a href="main.html">KTMG</a></span>
+                    <i class="bx bx-x siderbarClose"></i>
+                </div>
+                <ul class="nav_link">
+                    <li><a href="main.html">Home</a></li>
+                    <li><a href="ticket.html">Ticketing</a></li>
+                    <li><a href="map.html">Route & Timetable</a></li>
+                    <li><a href="login.html">Login</a></li>
+                </ul>
+            </div>
+
+            <div class="darkLight">
+                <div class="dark_light">
+                </div>
+                <div class="profile_icon">
+                    <img src="image/user_w.png" alt="" class="user_w" onclick="window.location.href='profile.html'">
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="main-container">
+        <!-- home section start -->
+        <section class="main" id="main">
+            <div class="content">
+                <h3>Start Your Train Journey</h3>
+                <p>Book tickets, explore destinations.</p>
+                <!-- <a href="main.html" class="button">Discover More</a> -->
+            </div>
+
+            <div class="video-container">
+                <video src="main_image/KTM.mp4" id="video-slider" loop autoplay></video>
+            </div>
+        </section>
+
+        <section class="section_container">
+            <p class="subheader">Train Support</p>
+            <h2 class="section_header">Plan your travel with confidence</h2>
+            <p class="section_description">
+                Find help with your bookings and travel plans, and see what to expect along your journey
+            </p>
+
+            <div class="plan">
+                <div class="plan_content">
+                    <span class="plan_number">01</span>
+                    <h4>Baggage Protection Plan</h4>
+                    <p>
+                        This plan offers coverage for lost, damaged, or stolen baggage during your train journey. It
+                        provides reimbursement for the value of your belongings, ensuring that you can replace essential
+                        items without incurring additional expenses. Baggage protection can give travelers peace of mind
+                        knowing that their belongings are covered in case of any mishaps.
+                    </p>
+
+                    <span class="plan_number">02</span>
+                    <h4>Travel Medical Insurance</h4>
+                    <p>
+                        Travel medical insurance is essential for travelers going on long journeys. It covers medical
+                        expenses incurred due to illness or injury during the trip, including hospitalization,
+                        medication,
+                        and emergency medical services. This insurance ensures that travelers receive proper medical
+                        care
+                        without worrying about hefty medical bills while away from home.
+                    </p>
+
+                    <span class="plan_number">03</span>
+                    <h4>Delay and Interruption Protection</h4>
+                    <p>
+                        This insurance plan provides coverage in case your train journey is delayed or interrupted due
+                        to
+                        reasons such as weather-related issues, mechanical failures, or strikes. It offers reimbursement
+                        for
+                        additional expenses incurred during the delay, such as accommodation, meals, and transportation,
+                        ensuring that travelers can continue their journey smoothly without bearing extra costs.
+                    </p>
+                </div>
+
+                <div class="plan_image">
+                    <img src="main_image/Intercity_pic.jpg" alt="plan" class="image_adjust" />
+                    <img src="main_image/ETS_pic.jpeg" alt="plan" class="image_adjust" />
+                    <img src="main_image/KTM_pic.jpg" alt="plan" class="image_adjust" />
+                </div>
+            </div>
+
+        </section>
+
+
+        <div class="card">
+            <h1>Announcement</h1>
+            <button id="prevBtn" class="slider-btn">
+                <img src="main_image/left.png" alt="Previous" class="image_adjust">
+            </button>
+            <div class="card-slider-container">
+                <div class="cardContainer">
+                    <article class="cardArticle">
+                        <img src="main_image/KTM1.jpg" alt="image" class="cardImg">
+
+                        <div class="cardInfo">
+                            <h2 class="cardTitle">My Rail Life Pass</h2>
+                            <span class="cardDescription">
+                                This MyRailLife pass is a free travel pass for Year 1 to Form 6 school students and
+                                OKU</span>
+                            <a href="main_image/KTMPass.pdf" class="cardBtn">Read More</a>
+                        </div>
+                    </article>
+
+                    <article class="cardArticle">
+                        <img src="main_image/info1.png" alt="image" class="cardImg">
+                        <div class="cardInfo">
+                            <h2 class="cardTitle">Ready. Tab. Go</h2>
+                            <span class="cardDescription">KTM Komuter users are now able to pay for their rides using a
+                                debit card at all stations</span>
+                            <a href="main_image/info1_details.pdf" class="cardBtn">Read More</a>
+                        </div>
+                    </article>
+
+                    <article class="cardArticle">
+                        <img src="main_image/info2.jpg" alt="image" class="cardImg">
+
+                        <div class="cardInfo">
+                            <h2 class="cardTitle">Rint 15</h2>
+                            <span class="cardDescription">Frequency of 15 minutes during peak working days</span>
+                            <a href="#" class="cardBtn">Read More</a>
+                        </div>
+                    </article>
+
+                    <article class="cardArticle">
+                        <img src="main_image/info3.png" alt="image" class="cardImg">
+
+                        <div class="cardInfo">
+                            <h2 class="cardTitle">Ride and Ride</h2>
+                            <span class="cardDescription">
+                                Cyclists, you can now bring your bicycles into KTM Komuter trains for free.</span>
+                            <a href="main_image/info3_details.pdf" class="cardBtn">Read More</a>
+                        </div>
+                    </article>
+
+                    <article class="cardArticle">
+                        <img src="main_image/info4.png" alt="image" class="cardImg">
+
+                        <div class="cardInfo">
+                            <h2 class="cardTitle">More Points More Rewards</h2>
+                            <span class="cardDescription">
+                                Rail Points can be exchanged for KTM Wallet credits</span>
+                            <a href="main_image/info4_details.pdf" class="cardBtn">Read More</a>
+                        </div>
+                    </article>
+
+                    <article class="cardArticle">
+                        <img src="main_image/info5.jpeg" alt="image" class="cardImg">
+                        <div class="cardInfo">
+                            <h2 class="cardTitle">My Sawasdee</h2>
+                            <span class="cardDescription">
+                                The train schedule for KL SENTRAL - HATYAI or HATYAI - KL SENTRAL</span>
+                            <a href="main_image/info5_details.pdf" class="cardBtn">Read More</a>
+                        </div>
+                    </article>
+
+                    <article class="cardArticle">
+                        <img src="main_image/info6.jpg" alt="image" class="cardImg">
+
+                        <div class="cardInfo">
+                            <h2 class="cardTitle">Hari Raya Aidilfitri 2024</h2>
+                            <span class="cardDescription">There is an additional ETS train when Hari Raya Aidilfitri
+                                2024.</span>
+                            <a href="main_image/info6_details.pdf" class="cardBtn">Read More</a>
+                        </div>
+                    </article>
+
+                    <article class="cardArticle">
+                        <img src="main_image/info7.jpg" alt="image" class="cardImg">
+
+                        <div class="cardInfo">
+                            <h2 class="cardTitle">Shuttle Tebrau Ticket Fares</h2>
+                            <span class="cardDescription">
+
+                                Tebrau Shuttle passengers who are Malaysian citizens now only need to pay RM5 for a trip
+                                from Woodlands to JB Sentral </span>
+                            <a href="main_image/info7_details.pdf" class="cardBtn">Read More</a>
+                        </div>
+                    </article>
+
+                    <article class="cardArticle">
+                        <img src="main_image/info8.png" alt="image" class="cardImg">
+
+                        <div class="cardInfo">
+                            <h2 class="cardTitle">Passenger Takaful Plan</h2>
+                            <span class="cardDescription">Passenger Takaful Plan for ETS service only</span>
+                            <a href="main_image/info8_details.pdf" class="cardBtn">Read More</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+            <button id="nextBtn" class="slider-btn">
+                <img src="main_image/right.png" alt="Next">
+            </button>
+        </div>
+
+        <div class="service">
+
+            <h1 class="texth1">Our Services</h1>
+            <h3 class="servicetext">Click on the picture below for our services</h3>
+            <img src="main_image/Combine.jpg" usemap="#image-map" class="image_adjust">
+
+            <map name="image-map">
+                <area target="_blank" alt="KTM Intercity" title="KTM Intercity" href="https://www.youtube.com/"
+                    coords="303,382,438,386,548,327,684,331,753,365,777,545,717,584,592,596,479,557,332,539,3,525,-3,412"
+                    shape="poly">
+                <area target="_blank" alt="ETS" title="ETS" href="https://www.facebook.com/"
+                    coords="757,365,929,316,989,310,1107,341,1150,456,1157,548,1083,583,988,600,774,569" shape="poly">
+                <area target="_blank" alt="KTM" title="KTM" href="https://www.instagram.com/"
+                    coords="1105,333,1216,314,1311,320,1417,360,1507,437,1567,518,1423,559,1284,559,1155,551,1143,394"
+                    shape="poly">
+            </map>
+        </div>
+
+        <section class="about">
+            <div class="about_image">
+                <img src="main_image/why_choose_us.jpg" alt="123454" height="100px" width="100px" class="image_adjust">
+            </div>
+
+            <div class="about_content">
+                <h3>Why Choose Us</h3>
+                <p>At KTMG, we pride ourselves on revolutionizing your travel experience. With our
+                    state-of-the-art train ticketing system, we offer unparalleled convenience and efficiency. Say
+                    goodbye
+                    to long queues and cumbersome booking processes.
+                </p>
+
+                <p>What sets us apart at KTMG is our commitment to customer satisfaction. Our platform is
+                    designed with your needs in mind, ensuring a smooth and hassle-free booking experience every
+                    time.Choose
+                    us for a stress-free and enjoyable travel experience from start to
+                    finish.
+                </p>
+
+                <div class="icon_container">
+                    <div class="image_icon">
+                        <img src="main_image/map_icon.png" alt="Map icon" height="100px" width="100px">
+                        <span>Top Destiantion</span>
+                    </div>
+
+                    <div class="image_icon">
+                        <img src="main_image/price_icon.png" alt="Price icon" height="100px" width="100px">
+                        <span>Affordable Price</span>
+                    </div>
+
+                    <div class="image_icon">
+                        <img src="main_image/support_icon.png" alt="Service icon" height="100px" width="100px">
+                        <span>24/7 guide Service</span>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="client">
+            <div class="client_container">
+                <h2 class="section_head">What Our Client Say</h2>
+                <div class="client_grid">
+                    <div class="client_card">
+                        <img src="main_image/user1.jpg" alt="User" class="image_adjust">
+                        <h3>John Deo</h3>
+                        <span>traveler</span>
+                        <div class="stars">
+                            <img src="main_image/five_star.png" alt="five star" class="image_adjust">
+                        </div>
+                        <p>I highly recommend this train ticketing system. It's incredibly user-friendly, and I had no
+                            issues booking tickets for my trip. The app's design is modern and visually appealing. I
+                            will
+                            definitely use it again for future travels.
+                        </p>
+                    </div>
+
+                    <div class="client_card">
+                        <img src="main_image/user2.jpg" alt="User" class="image_adjust">
+                        <h3>Jimmy Kee</h3>
+                        <span>traveler</span>
+                        <div class="stars">
+                            <img src="main_image/four_star.png" alt="five star" class="image_adjust">
+                        </div>
+                        <p>I found the train ticketing system to be reliable and convenient. The ticket prices were
+                            competitive, and I liked the feature that allows you to track your train in real-time. It
+                            would
+                            be nice to have more discounts or loyalty rewards for frequent travelers.
+                        </p>
+                    </div>
+
+                    <div class="client_card">
+                        <img src="main_image/user3.jpg" alt="User" class="image_adjust">
+                        <h3>Nandini Gupta</h3>
+                        <span>traveler</span>
+                        <div class="stars">
+                            <img src="main_image/five_star.png" alt="five star" class="image_adjust">
+                        </div>
+                        <p>This train ticketing system is fantastic! Booking tickets was a breeze, and I love how
+                            seamless
+                            the whole process is. The app is intuitive, and I appreciate the timely notifications about
+                            my
+                            journey. Keep up the excellent work!
+                        </p>
+                    </div>
+
+                    <div class="client_card">
+                        <img src="main_image/user4.jpg" alt="User" class="image_adjust">
+                        <h3>Firdaus bin Ismail</h3>
+                        <span>traveler</span>
+                        <div class="stars">
+                            <img src="main_image/five_star.png" alt="five star" class="image_adjust">
+                        </div>
+                        <p>This train ticketing system is fantastic! Booking tickets was a breeze, and I love how
+                            seamless
+                            the whole process is. The app is intuitive, and I appreciate the timely notifications about
+                            my
+                            journey. Keep up the excellent work!
+                        </p>
+                    </div>
+
+                    <div class="client_card">
+                        <img src="main_image/user5.jpg" alt="User" class="image_adjust">
+                        <h3>Khairudin Aljunied</h3>
+                        <span>traveler</span>
+                        <div class="stars">
+                            <img src="main_image/five_star.png" alt="five star" class="image_adjust">
+                        </div>
+                        <p>I had an excellent experience using this train ticketing system. The booking process was
+                            straightforward, and I appreciated the detailed information provided about train schedules
+                            and
+                            seat availability. I will definitely use it again and recommend it to others.
+                        </p>
+                    </div>
+
+                    <div class="client_card">
+                        <img src="main_image/user6.jpg" alt="User" class="image_adjust">
+                        <h3>Amirul bin Abdullah</h3>
+                        <span>traveler</span>
+                        <div class="stars">
+                            <img src="main_image/four_star.png" alt="five star" class="image_adjust">
+                        </div>
+                        <p>The train ticketing system is efficient and easy to navigate. I appreciated the variety of
+                            payment options available. My only suggestion would be to adding the search filters for
+                            finding
+                            specific train routes.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+    <!-- home section end -->
+
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="f-col">
+                    <h4>About KTMG</h4>
+                    <ul>
+                        <li><a href="corporate.html">Corporate</a></li>
+                        <li><a href="aboutus.html">About Us</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                        <li><a href="feedback.html">Feedback Form</a></li>
+                    </ul>
+                </div>
+                <div class="f-col">
+                    <h4>Timetable</h4>
+                    <ul>
+                        <li><a href="ktm.html">KTM Komuter</a></li>
+                        <li><a href="ets.html">Electric Train Services(ETS)</a></li>
+                        <li><a href="intercity.html">KTM Intercity</a></li>
+                    </ul>
+                </div>
+                <div class="f-col">
+                    <h4>Social Media</h4>
+                    <div id="info">
+                        <div class="address">
+                            <p>KTMG Corporate Headquarters,</p>
+                            <p>Jalan Genting Kelang,</p>
+                            <p>53000 Wilayah Persekeutuan,</p>
+                            <p>Kuala Lumpur</p>
+                        </div>
+
+                        <div class="contact">
+                            <p>&nbsp;</p>
+                            <p>&#9743;Phone:<a href="tel:+6031234567"> +603-1234567</a></p>
+                            <p>&#9993; Email :<a href="mailto:service@ktmb.com.my"> service@ktmb.com.my</a></p>
+                            <p>Operation time: 8:00am - 12.00am</p>
+                        </div>
+                    </div>
+                    <div class="soc">
+                        <a href="https://www.facebook.com/ktmberhad/" target="_blank"><img src="image/facebook.png"
+                                alt="facebook" class="fb"></a>
+                        <a href="https://www.instagram.com/ktmbofficial/?hl=en" target="_blank"><img
+                                src="image/instagram.png" alt="instagram" class="ig"></a>
+                        <a href="https://www.youtube.com/KTMBRailChannel" target="_blank"><img src="image/youtube.png"
+                                alt="youtube" class="yt"></a>
+                        <a href="https://twitter.com/ktm_berhad?lang=en" target="_blank"><img src="image/X.png"
+                                alt="twitter" class="twitter" width="35px" height="39px"></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <div class="copyr">
+        <p>2018 All Rights Reserved KTM Berhad, KTM Berhad Shall Not Be Liable For Any Loss Or Damage Caused By The
+            Usage Of Any Information Obtained From This Site.</p>
+        <p>&copy; Copyright 2018 By KTM Berhad</p>
+    </div>
+</body>
+
+<script src="basic.js"></script>
+
+</html>

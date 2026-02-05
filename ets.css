@@ -1,0 +1,204 @@
+/* Common styles */
+
+.ets_wrapper {
+    /* position it at center */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 50px;
+}
+
+.ets_container {
+    /* display: flex;
+    justify-content: flex-start; 
+    align-items: center; */
+    perspective: 1500px;
+    margin-bottom: 10px; 
+}
+
+.ets_card {
+    height: 1010px;
+    width: 900px;
+    position: relative;
+    transform-style: preserve-3d;
+    transition: transform 0.6s;
+    margin-bottom: 20px; 
+}
+
+/* Allow card flip effect */
+.ets_card.flip {
+    transform: rotateY(180deg);
+}
+
+.front,
+.back {
+    height: 100%;
+    width: 100%;
+    box-shadow: 0 0 5px 2px rgba(50, 50, 50, 0.25);
+    position: absolute;
+    backface-visibility: hidden;
+}
+
+.back {
+    background-image: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url(route_img/etsBack1.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    /* background-color: #ffffff; */
+    transform: rotateY(180deg);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5rem;
+}
+
+.description {
+    width: 90%;
+    text-align: justify;
+    padding: 20px;
+    font-size: 18px;
+    color: white;
+    background-color: rgba(50, 50, 50, 0.605);
+    border: 1px solid silver;
+}
+
+.description h2, .description p{
+    padding-bottom: 10px;
+}
+
+.description ul li {
+    padding-left: 10px;
+    list-style-position: inside;
+}
+
+.route_map {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    perspective: 1000px;
+    margin-bottom: 20px; /* Adjust margin as needed */
+}
+
+.route_map img {
+    max-width: 100%;
+    transition: transform 0.6s;
+}
+
+.topic {
+    text-align: center; /* Horizontally align the topic */
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.timetable {
+    padding: 10px;
+    width: 80%;
+    margin: auto;
+}
+
+.table_topic {
+    border: 2px solid black;
+    padding: 10px;
+    width: 80%;
+    margin: auto;
+    margin-bottom: 10px;
+    box-shadow: 0 0 5px 2px rgba(50, 50, 50, 0.25);
+}
+
+/* CSS for changing table row background color to white */
+#tableContainer1 table tr:not([style]), 
+#tableContainer2 table tr:not([style]), 
+#tableContainer3 table tr:not([style]), 
+#tableContainer4 table tr:not([style]), 
+#tableContainer5 table tr:not([style]), 
+#tableContainer6 table tr:not([style]) {
+    background-color: white;
+}
+
+.spacing {
+    margin-bottom: 40px;
+}
+
+.ets{
+    margin-left: 165px;
+    display: inline-flex;
+    margin-right: -100px;
+    justify-items: center;
+    align-items: center;
+}
+
+.link td{
+    text-align: left;
+}
+
+@media only screen and (max-width: 600px) {
+    .topic {
+        font-size: 20px;
+        text-align: center;
+    }
+
+    .ets_card {
+        height: 421.25px;
+        width: 375px;
+        position: relative;
+        margin-bottom: 20px; 
+    }
+
+    .description {
+        font-size: 8px;
+    }
+
+    .click_prompt {
+        font-size: 10px;
+    }
+    
+    .timetable, .ets, .table_topic {
+        display: none;
+    }
+}
+
+@media only screen and (min-width:601px) and (max-width: 940px) {
+    .topic {
+        font-size: 25px;
+        text-align: center;
+    }
+
+    .ets_card {
+        height: 632px;
+        width: 562.5px;
+        position: relative;
+        margin-bottom: 20px; 
+    }
+
+    .description {
+        font-size: 12px;
+    }
+
+    .click_prompt {
+        font-size: 14px;
+    }
+    
+    .timetable, .ets, .table_topic {
+        display: none;
+    }
+}
+
+@media only screen and (min-width:941px) and (max-width: 1246px) {
+
+    .ets_card {
+        height: 632px;
+        width: 562.5px;
+        position: relative;
+        margin-bottom: 20px; 
+    }
+
+    .description {
+        font-size: 12px;
+    }
+
+    .click_prompt {
+        font-size: 14px;
+    }
+
+}

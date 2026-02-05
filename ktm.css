@@ -1,0 +1,257 @@
+/* Common styles */
+
+.ktm_wrapper {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 50px;
+}
+
+.ktm_container {
+    perspective: 1500px;
+    margin-bottom: 10px; 
+}
+
+.ktm_card {
+    height: 650px;
+    width: 1100px;
+    position: relative;
+    transform-style: preserve-3d;
+    transition: transform 0.6s;
+    margin-bottom: 20px; 
+}
+
+/* Allow card flip effect */
+.ktm_card.flip {
+    transform: rotateY(180deg);
+}
+
+.front,
+.back {
+    height: 116.2%;
+    width: 100%;
+    box-shadow: 0 0 5px 2px rgba(50, 50, 50, 0.25);
+    position: absolute;
+    backface-visibility: hidden;
+}
+
+.back {
+    background-image: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url(route_img/ktmBack1.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    /* background-color: #ffffff; */
+    transform: rotateY(180deg);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5rem;
+    height: 116.2%;
+}
+
+.description {
+    width: 90%;
+    text-align: justify;
+    padding: 20px;
+    font-size: 15px;
+    color: white;
+    background-color: rgba(50, 50, 50, 0.605);
+    border: 1px solid silver;
+}
+
+.description h2, .description p{
+    padding-bottom: 10px;
+}
+
+.description ul li {
+    padding-left: 10px;
+    list-style-position: inside;
+}
+
+.route_map {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    perspective: 1000px;
+    margin-bottom: 20px;
+}
+
+.route_map img {
+    max-width: 100%;
+    height: 755px; /* Ensure image maintains aspect ratio */
+    transition: transform 0.6s;
+}
+
+.topic {
+    text-align: center; /* Horizontally align the topic */
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.timetable {
+    padding: 10px;
+    width: 80%;
+    margin: auto;
+}
+
+.table_topic {
+    border: 2px solid black;
+    padding: 10px;
+    width: 80%;
+    margin: auto;
+    margin-bottom: 10px;
+    box-shadow: 0 0 5px 2px rgba(50, 50, 50, 0.25);
+}
+
+/* CSS for changing table row background color to white */
+#tableContainer1 table tr:not([style]), 
+#tableContainer2 table tr:not([style]), 
+#tableContainer3 table tr:not([style]), 
+#tableContainer4 table tr:not([style]),
+#tableContainer5 table tr:not([style]),
+#tableContainer6 table tr:not([style]),
+#tableContainer7 table tr:not([style]),
+#tableContainer8 table tr:not([style]) {
+    background-color: white;
+}
+
+.spacing {
+    margin-bottom: 40px;
+}
+
+.click_prompt{
+    margin-top: 7%;
+}
+
+.ktm{
+    margin-left: 180px;
+    justify-items: center;
+    align-items: center;
+}
+
+.ktm1{
+    margin-left: 180px;
+    margin-top: -15px;
+    margin-right: -150px;
+    display: inline-flex;
+}
+
+.link td{
+    text-align: left;
+}
+
+@media only screen and (max-width: 520px) {
+    .topic {
+        font-size: 20px;
+        text-align: center;
+    }
+
+    .front img {
+        height: 268px;
+        width: 400px;
+    }
+
+    .ktm_card {
+        height: 230px;
+        width: 400px;
+        position: relative;
+        margin-bottom: 20px; 
+    }
+
+    .front {
+        background-size: 50%;
+    }
+    
+    .description {
+        font-size: 7px;
+    }
+    
+    .click_prompt {
+        font-size: 10px;
+        margin-bottom: -10%;
+    }
+
+    .timetable, .ktm, .ktm1, .table_topic, .route_topic {
+        display: none;
+    }
+}
+
+@media only screen and (min-width: 521px) and (max-width: 620px){
+    .topic {
+        font-size: 25px;
+        text-align: center;
+    }
+
+    .front img {
+        height: 335px;
+        width: 500px;
+    }
+
+    .ktm_card {
+        height: 287.5px;
+        width: 500px;
+        position: relative;
+    }
+    
+    .description {
+        font-size: 10px;
+    }
+    
+    .timetable, .ktm, .ktm1, .table_topic, .route_topic {
+        display: none;
+    }
+}
+
+@media only screen and (min-width: 621px) and (max-width: 830px){
+    .topic {
+        font-size: 25px;
+        text-align: center;
+    }
+
+    .front img {
+        height: 402px;
+        width: 600px;
+    }
+
+    .ktm_card {
+        height: 345px;
+        width: 600px;
+        position: relative;
+    }
+    
+    .description {
+        font-size: 12px;
+    }
+    
+    .timetable, .ktm, .ktm1, .table_topic, .route_topic {
+        display: none;
+    }
+}
+
+@media only screen and (min-width: 831px) and (max-width: 1246px){
+
+    .front img {
+        height: 536px;
+        width: 800px;
+    }
+
+    .ktm_card {
+        height: 460px;
+        width: 800px;
+        position: relative;
+    }
+
+    .front {
+        background-size: 70%;
+    }
+    
+    .description {
+        font-size: 12px;
+    }
+    
+}
+
+

@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8" />
+    <!--CSS-->
+    <link href="basic.css" rel="stylesheet" />
+    <link href="ticket.css" rel="stylesheet" />
+    <meta name="keywords" content="ktmb, train, keretapi, transports">
+    <title>KTMG Keretapi Tanah Melayu Go!</title>
+
+</head>
+
+
+<body>
+    <nav>
+        <div class="nav_bar">
+            <img src="image/menu.png" alt="sidebaer" class="sidebarOpen" />
+            <a href="main.html"><img src="image/icon.png" alt="" class="logo" /></a>
+            <div class="menu">
+                <div class="side_menu">
+                    <span class="logo"><a href="main.html">KTMG</a></span>
+                    <i class="bx bx-x siderbarClose"></i>
+                </div>
+                <ul class="nav_link">
+                    <li><a href="main.html">Home</a></li>
+                    <li><a href="ticket.html">Ticketing</a></li>
+                    <li><a href="map.html">Route & Timetable</a></li>
+                    <li><a href="login.html">Login</a></li>
+                </ul>
+            </div>
+
+            <div class="darkLight">
+                <div class="dark_light">
+                </div>
+                <div class="profile_icon">
+                    <img src="image/user_w.png" alt="" class="user_w" onclick="window.location.href='profile.html'">
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section class="ticketing" id="ticketing">
+        <h1 class="title1">
+            <span>W</span>
+            <span>E</span>
+            <span>L</span>
+            <span>C</span>
+            <span>O</span>
+            <span>M</span>
+            <span>E</span>
+        </h1>
+        <div class="tic_row">
+            <div class="image">
+                <img src="ticketing_image/ticket.jpg" alt="">
+            </div>
+            <form action="">
+                <div>
+                    <div class="choose">
+                        <h3 style="margin-bottom: 10px;">Get Quote:</h3>
+                        <div id="chooseTrip">
+                            <input name="typeTrip" type="radio" id="oneTrip" onchange="selectTripType('oneTrip')" />
+                            <label for="oneTrip" style="margin-right: 50px;">One-Trip</label>
+                            <input name="typeTrip" type="radio" id="roundTrip" onchange="selectTripType('roundTrip')" />
+                            <label for="roundTrip">Round-Trip</label>
+                        </div>
+                    </div>
+                </div>
+
+                <div>
+                    <div class="choose">
+                        <h3 style="margin-bottom: 10px;">Type of Transportation:</h3>
+                        <div id="chooseTransport">
+                            <input name="typeTransport" type="radio" id="KTM" value="KTM"
+                                onchange="displayTransportOpt()">
+                            <label for="KTM" style="margin-right: 90px;">KTM</label>
+                            <input name="typeTransport" type="radio" id="Intercity" value="Intercity"
+                                onchange="displayTransportOpt()">
+                            <label for="Intercity" style="margin-right: 90px;">Intercity</label>
+                            <input name="typeTransport" type="radio" id="ETS" value="ETS"
+                                onchange="displayTransportOpt()">
+                            <label for="ETS">ETS</label>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="inputBox">
+                    <h3 style="margin-left: 10px; margin-bottom: 10px;">From</h3>
+                    <select id="from" name="from" required onchange="updateFromInputBox()">
+                        <option value=""></option>
+                    </select>
+                </div>
+                <div class="inputBox">
+                    <h3 style="margin-left: 10px; margin-bottom: 10px;">To</h3>
+                    <select id="to" name="to" required onchange="updateToInputBox()">
+                        <option value=""></option>
+                    </select>
+                </div>
+
+
+                <div class="inputBox">
+                    <h3 style="margin-left: 10px; margin-bottom: 10px;">Departure Date</h3>
+                    <input type="date" id="departureDate" checked>
+
+                </div>
+
+                <div class="inputBox">
+                    <h3 id="return-display" style="margin-left: 10px; margin-bottom: 10px;">Return Date</h3>
+                    <input type="date" id="returnDate">
+                </div>
+                <div>
+                    <button type="button" onclick="selectSeat()" class="btn">SEARCH</button>
+                </div>
+            </form>
+        </div>
+    </section>
+    <footer>
+        <div class="container">
+          <div class="row">
+            <div class="f-col">
+              <h4>About KTMG</h4>
+              <ul>
+                <li><a href="corporate.html">Corporate</a></li>
+                <li><a href="aboutus.html">About Us</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+                <li><a href="feedback.html">Feedback Form</a></li>
+              </ul>
+            </div>
+            <div class="f-col"> 
+              <h4>Timetable</h4>
+              <ul>
+                <li><a href="ktm.html">KTM Komuter</a></li>
+                <li><a href="ets.html">Electric Train Services(ETS)</a></li>
+                <li><a href="intercity.html">KTM Intercity</a></li>
+              </ul>
+            </div>
+            <div class="f-col">
+              <h4>Social Media</h4>
+              <div id="info">
+                <div class="address">
+                  <p>KTMG Corporate Headquarters,</p>
+                  <p>Jalan Genting Kelang,</p>
+                  <p>53000 Wilayah Persekeutuan,</p>
+                  <p>Kuala Lumpur</p>
+                </div>
+    
+                <div class="contact">
+                  <p>&nbsp;</p>
+                  <p>&#9743;Phone:<a href="tel:+6031234567"> +603-1234567</a></p>
+                  <p>&#9993; Email :<a href="mailto:service@ktmb.com.my"> service@ktmb.com.my</a></p>
+                  <p>Operation time: 8:00am - 12.00am</p>
+                </div>
+              </div>
+              <div class="soc">
+                <a href="https://www.facebook.com/ktmberhad/" target="_blank"><img src="image/facebook.png" alt="facebook"
+                    class="fb"></a>
+                <a href="https://www.instagram.com/ktmbofficial/?hl=en" target="_blank"><img src="image/instagram.png"
+                    alt="instagram" class="ig"></a>
+                <a href="https://www.youtube.com/KTMBRailChannel" target="_blank"><img src="image/youtube.png" alt="youtube"
+                    class="yt"></a>
+                <a href="https://twitter.com/ktm_berhad?lang=en" target="_blank"><img src="image/X.png" alt="twitter"
+                    class="twitter" width="35px" height="39px"></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </footer>
+    <div class="copyr">
+        <p>2018 All Rights Reserved KTM Berhad, KTM Berhad Shall Not Be Liable For Any Loss Or Damage Caused By The
+            Usage Of Any Information Obtained From This Site.</p>
+        <p>&copy; Copyright 2018 By KTM Berhad</p>
+    </div>
+</body>
+<script src="basic.js"></script>
+<script src="ticket.js"></script>
+
+</html>
